@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T18:23+00:00",
+ "gerado_em": "2026-11-28T21:55+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -74,13 +74,6 @@
  "aquecimento": {
   "pausado": false,
   "mensagens": [
-   {
-    "id": "G4",
-    "quando": "2026-11-25T21:00:00+00:00",
-    "estado": "saltada",
-    "texto": "Amanhã, às 13h (10h no Brasil), vou mostrar na prática como organizar o atendimento da clínica desde o primeiro contacto até à marcação.\n\nVou mostrar:\n\n• Como tornar visível o que acontece depois de o contacto chegar.\n• Como a equipa participa na mudança sem precisar de perceber de tecnologia.\n• Como encaixar isto na rotina real da clínica.\n• Que métricas acompanhar em cada etapa.\n\nNão é preciso mais procura para começar. É preciso ver o que acontece à que já chega.\n\nSe fizer sentido, tragam também quem atende o WhatsApp da clínica: vai ser útil para os dois. Não é obrigatório, e quem vier sozinho também aproveita tudo.\n\n⏰ Até amanhã, às 13h (10h no Brasil).",
-    "imagens": 0
-   },
    {
     "id": "G5",
     "quando": "2026-11-26T09:30:00+00:00",
