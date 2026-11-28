@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T16:22+00:00",
+ "gerado_em": "2026-11-28T17:22+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -751,11 +751,7 @@
    "2026-11-28 11:00 ENVIADA GSa1: id 130033"
   ]
  },
- "timer": {
-  "id": "123jpnbftzj",
-  "nome": "[Dra. Telma Sousa] Implementação Dra. Telma 6/6 · € 582,84 (atrasada)",
-  "desde": "2026-11-28T16:20+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 117,
