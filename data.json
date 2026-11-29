@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T13:13+00:00",
+ "gerado_em": "2026-11-29T14:13+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -74,13 +74,6 @@
  "aquecimento": {
   "pausado": false,
   "mensagens": [
-   {
-    "id": "G11",
-    "quando": "2026-11-26T13:15:00+00:00",
-    "estado": "enviada",
-    "texto": "🤷‍♂️ Ainda vão a tempo!\n\nA MELHOR PARTE DA AULA VAI COMEÇAR AGORA!\n\nEstou a mostrar na prática como organizar as etapas do atendimento!\n\n👇 Carreguem no link abaixo e entrem na aula:\nhttps://meet.google.com/ehy-eymf-bpj\n\nAinda vão a tempo!",
-    "imagens": 0
-   },
    {
     "id": "GP1",
     "quando": "2026-11-26T16:00:00+00:00",
