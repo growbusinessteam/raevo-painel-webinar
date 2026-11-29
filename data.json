@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T19:13+00:00",
+ "gerado_em": "2026-11-29T20:13+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -91,7 +91,7 @@
    {
     "id": "GD1",
     "quando": "2026-11-29T19:00:00+00:00",
-    "estado": "agendada",
+    "estado": "saltada",
     "texto": "*Pergunta rápida para a semana* 👇\n\nOnde é que a vossa clínica perde mais contactos?\n\n1️⃣ A mensagem chega e demora a ter resposta\n2️⃣ A conversa fica a meio, sem ninguém responsável por ela\n3️⃣ A pessoa diz \"vou pensar\" e ninguém volta a falar com ela\n\nRespondam só com o número. Na quinta, às 13h (10h no Brasil), mostro o que fazer em cada um dos casos.",
     "imagens": 0
    },
@@ -209,12 +209,12 @@
    }
   ],
   "ultimos_registos": [
-   "2026-11-26 16:02 ENVIADA GP1: id 128169",
-   "2026-11-27 12:04 ENVIADA GS1: id 129071",
    "2026-11-28 11:00 ENVIADA GSa1: id 130033",
    "2026-11-29 19:01 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-11-29 19:06 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-11-29 19:11 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+   "2026-11-29 19:11 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-11-29 19:16 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-11-29 19:21 SALTADA GD1 (21 min depois da hora)"
   ]
  },
  "timer": null,
