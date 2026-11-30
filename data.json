@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T09:42+00:00",
+ "gerado_em": "2026-11-30T10:59+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -550,7 +550,7 @@
   }
  ],
  "aquecimento": {
-  "pausado": false,
+  "pausado": true,
   "mensagens": [
    {
     "id": "GS1",
@@ -576,7 +576,7 @@
    {
     "id": "G1",
     "quando": "2026-11-30T10:00:00+00:00",
-    "estado": "agendada",
+    "estado": "enviada",
     "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\n\nPessoal, na quinta-feira, às 13h (10h no Brasil), vou mostrar como uma clínica passou de não medir nada a saber exatamente quantos contactos se tornam consulta e qual é a próxima decisão.\n\nAntes, quando alguém pedia o valor e dizia que ia pensar, isso não ficava registado em lado nenhum. Para retomar, era preciso procurar a conversa no WhatsApp. E ninguém sabia dizer quantos contactos chegavam à marcação.\n\nDepois de cada contacto ganhar uma etapa, um responsável e um próximo passo, a secretária passou a:\n\n• responder primeiro a quem tinha mandado mensagem\n• retomar, etapa a etapa, quem recebeu o valor e ainda não marcou\n• saber, sem depender da memória, quem estava à espera de retorno\n\nE a clínica passou a ver os números: 77% dos contactos encerrados tornaram-se consulta. Com isso, sabe que o atendimento converte bem e que o próximo passo é trazer mais contactos.\n\nNa quinta-feira, às 13h (10h no Brasil), vou abrir uma aula ao vivo a mostrar esta estrutura.\n\nO link será enviado aqui no grupo.",
     "imagens": 1
    },
@@ -684,21 +684,28 @@
     "estado": "agendada",
     "texto": "*Pergunta rápida para a semana* 👇\n\nOnde é que a vossa clínica perde mais contactos?\n\n1️⃣ A mensagem chega e demora a ter resposta\n2️⃣ A conversa fica a meio, sem ninguém responsável por ela\n3️⃣ A pessoa diz \"vou pensar\" e ninguém volta a falar com ela\n\nRespondam só com o número. Na quinta, às 13h (10h no Brasil), mostro o que fazer em cada um dos casos.",
     "imagens": 0
+   },
+   {
+    "id": "G1",
+    "quando": "2026-12-07T10:00:00+00:00",
+    "estado": "agendada",
+    "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\n\nPessoal, na quinta-feira, às 13h (10h no Brasil), vou mostrar como uma clínica passou de não medir nada a saber exatamente quantos contactos se tornam consulta e qual é a próxima decisão.\n\nAntes, quando alguém pedia o valor e dizia que ia pensar, isso não ficava registado em lado nenhum. Para retomar, era preciso procurar a conversa no WhatsApp. E ninguém sabia dizer quantos contactos chegavam à marcação.\n\nDepois de cada contacto ganhar uma etapa, um responsável e um próximo passo, a secretária passou a:\n\n• responder primeiro a quem tinha mandado mensagem\n• retomar, etapa a etapa, quem recebeu o valor e ainda não marcou\n• saber, sem depender da memória, quem estava à espera de retorno\n\nE a clínica passou a ver os números: 77% dos contactos encerrados tornaram-se consulta. Com isso, sabe que o atendimento converte bem e que o próximo passo é trazer mais contactos.\n\nNa quinta-feira, às 13h (10h no Brasil), vou abrir uma aula ao vivo a mostrar esta estrutura.\n\nO link será enviado aqui no grupo.",
+    "imagens": 1
    }
   ],
   "ultimos_registos": [
-   "2026-11-28 11:00 ENVIADA GSa1: id 130033",
    "2026-11-29 19:01 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-11-29 19:06 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-11-29 19:11 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-11-29 19:16 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-11-29 19:21 SALTADA GD1 (21 min depois da hora)"
+   "2026-11-29 19:21 SALTADA GD1 (21 min depois da hora)",
+   "2026-11-30 10:01 ENVIADA G1: id 131196"
   ]
  },
  "timer": {
   "id": "123jpnbfydg",
   "nome": "[Raevo] Objetivos por área no Raevo OS e planejamento semanal do Alysson",
-  "desde": "2026-11-30T09:42+00:00"
+  "desde": "2026-11-30T10:54+00:00"
  },
  "convites": {
   "lista": 241,
