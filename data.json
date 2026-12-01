@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T09:58+00:00",
+ "gerado_em": "2026-12-01T10:59+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -552,13 +552,6 @@
  "aquecimento": {
   "pausado": false,
   "mensagens": [
-   {
-    "id": "GSa1",
-    "quando": "2026-11-28T11:00:00+00:00",
-    "estado": "enviada",
-    "texto": "*Teste de 5 minutos para fazer hoje* ⏱️\n\nAbram o WhatsApp da clínica e contem:\n\n→ quantas pessoas pediram o valor esta semana\n→ quantas dessas marcaram\n→ quantas ficaram sem resposta depois do \"vou pensar\"\n\nSe o terceiro número não for zero, há pacientes à espera de alguém que volte a falar com eles.\n\nRespondam aqui com o número que encontraram 👇",
-    "imagens": 0
-   },
    {
     "id": "GD1",
     "quando": "2026-11-29T19:00:00+00:00",
