@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T12:01+00:00",
+ "gerado_em": "2026-12-01T17:03+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -91,7 +91,7 @@
    {
     "id": "GT1",
     "quando": "2026-12-01T12:00:00+00:00",
-    "estado": "agendada",
+    "estado": "saltada",
     "texto": "*Quinta-feira, às 13h (10h no Brasil), aula ao vivo* 🟢\n\nUma clínica que acompanhamos passou a ver isto: 77% dos contactos encerrados tornaram-se consulta.\n\nNão foi com mais anúncios. Foi a dar a cada contacto uma etapa, um responsável e um próximo passo.\n\nNa quinta mostro como montar isso na vossa clínica, com a procura que já têm.\n\n⏰ Quinta, 13h (10h no Brasil), no Google Meet\n❌ Não fica gravada\n\nSe fizer sentido, tragam também quem atende o WhatsApp da clínica: vai ser útil para os dois. Não é obrigatório, e quem vier sozinho também aproveita tudo.\n\nFixem este grupo no topo do WhatsApp para não perderem o link.",
     "imagens": 0
    },
@@ -209,12 +209,12 @@
    }
   ],
   "ultimos_registos": [
-   "2026-11-29 19:01 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-11-29 19:06 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-11-29 19:11 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-11-29 19:16 ERRO GD1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-11-29 19:21 SALTADA GD1 (21 min depois da hora)",
-   "2026-11-30 10:01 ENVIADA G1: id 131196"
+   "2026-11-30 10:01 ENVIADA G1: id 131196",
+   "2026-12-01 12:04 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-01 12:09 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-01 12:14 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-01 12:19 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-01 12:24 SALTADA GT1 (25 min depois da hora)"
   ]
  },
  "timer": null,
