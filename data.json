@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T15:04+00:00",
+ "gerado_em": "2026-12-02T16:05+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -583,7 +583,7 @@
    {
     "id": "G3",
     "quando": "2026-12-02T16:00:00+00:00",
-    "estado": "agendada",
+    "estado": "enviada",
     "texto": "Amanhã, às 13h (10h no Brasil), aula ao vivo sobre o caminho do primeiro contacto até à marcação na clínica.\n\nA aula é para clínicas que:\n\n → já recebem pedidos de informação pelo WhatsApp\n → têm alguém responsável pelo atendimento\n → mas nem sempre conseguem ver o que aconteceu a cada contacto depois da primeira mensagem\n\n⏰ Amanhã, às 13h (10h no Brasil), ao vivo no Google Meet",
     "imagens": 0
    },
@@ -691,22 +691,25 @@
     "estado": "agendada",
     "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\n\nPessoal, amanhã, às 13h (10h no Brasil), vou mostrar como uma clínica passou de não medir nada a saber exatamente quantos contactos se tornam consulta e qual é a próxima decisão.\n\nAntes, quando alguém pedia o valor e dizia que ia pensar, isso não ficava registado em lado nenhum. Para retomar, era preciso procurar a conversa no WhatsApp. E ninguém sabia dizer quantos contactos chegavam à marcação.\n\nDepois de cada contacto ganhar uma etapa, um responsável e um próximo passo, a secretária passou a:\n\n• responder primeiro a quem tinha mandado mensagem\n• retomar, etapa a etapa, quem recebeu o valor e ainda não marcou\n• saber, sem depender da memória, quem estava à espera de retorno\n\nE a clínica passou a ver os números: 77% dos contactos encerrados tornaram-se consulta. Com isso, sabe que o atendimento converte bem e que o próximo passo é trazer mais contactos.\n\nAmanhã, às 13h (10h no Brasil), vou abrir uma aula ao vivo a mostrar esta estrutura.\n\nO link será enviado aqui no grupo.",
     "imagens": 1
+   },
+   {
+    "id": "G3",
+    "quando": "2026-12-09T16:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Amanhã, às 13h (10h no Brasil), aula ao vivo sobre o caminho do primeiro contacto até à marcação na clínica.\n\nA aula é para clínicas que:\n\n → já recebem pedidos de informação pelo WhatsApp\n → têm alguém responsável pelo atendimento\n → mas nem sempre conseguem ver o que aconteceu a cada contacto depois da primeira mensagem\n\n⏰ Amanhã, às 13h (10h no Brasil), ao vivo no Google Meet",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-01 12:04 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-12-01 12:09 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-12-01 12:14 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-12-01 12:19 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-12-01 12:24 SALTADA GT1 (25 min depois da hora)",
-   "2026-12-02 09:08 ENVIADA G2: id 133475"
+   "2026-12-02 09:08 ENVIADA G2: id 133475",
+   "2026-12-02 16:03 ENVIADA G3: id 134062"
   ]
  },
- "timer": {
-  "id": "123jpnbf8jp",
-  "nome": "[Raevo] Comercial: prospecção, ligações, e-mails e follow-ups",
-  "desde": "2026-12-02T14:29+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 117,
