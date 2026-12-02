@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T17:06+00:00",
+ "gerado_em": "2026-12-02T18:07+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -65,490 +65,12 @@
    "caminho": "docs/mensagens-grupo-privado.md"
   }
  ],
- "erros": [],
- "funil": [
-  {
-   "etapa": "Respondeu Formulário",
-   "total": 6
-  },
-  {
-   "etapa": "Entrou no Grupo",
-   "total": 17
-  },
-  {
-   "etapa": "Compareceu Webinar",
-   "total": 0
-  },
-  {
-   "etapa": "Diagnóstico agendado",
-   "total": 0
-  },
-  {
-   "etapa": "Diagnóstico realizado",
-   "total": 0
-  },
-  {
-   "etapa": "Recebeu Oferta",
-   "total": 0
-  },
-  {
-   "etapa": "Contrato e Pagamento",
-   "total": 0
-  },
-  {
-   "etapa": "Ganha",
-   "total": 0
-  },
-  {
-   "etapa": "Perdida",
-   "total": 1
-  }
+ "erros": [
+  "funil: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "timer: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
  ],
- "tarefas": [
-  {
-   "id": "123jpnbcxnv",
-   "nome": "[Raevo] Execução do funil e webinar — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnv",
-   "estado": "em curso",
-   "status": "ativo",
-   "cor": "#12a594",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2027-01-19",
-   "lista": "Projetos Internos",
-   "pai": null,
-   "atualizado": "2026-11-03T15:37:09.977000+00:00"
-  },
-  {
-   "id": "123jpnbcxmz",
-   "nome": "[Raevo] Campanha de captação de clientes para o CRM — 3 meses — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxmz",
-   "estado": "em curso",
-   "status": "planejamento",
-   "cor": "#6647f0",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2027-01-19",
-   "lista": "Planejamento & Cronograma",
-   "pai": null,
-   "atualizado": "2026-11-24T11:13:00.877000+00:00"
-  },
-  {
-   "id": "123jpnbfj8w",
-   "nome": "[Raevo] Acompanhar convites da rede para a aula (e-book, anúncios, reativação)",
-   "url": "https://app.clickup.com/t/123jpnbfj8w",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-27",
-   "lista": "Planejamento & Cronograma",
-   "pai": "[Raevo] Campanha de captação de clientes para o CRM — 3 meses — Atendimento Organizado",
-   "atualizado": "2026-11-26T14:14:13.726000+00:00"
-  },
-  {
-   "id": "123jpnbcxng",
-   "nome": "[Raevo] Estratégia de conteúdos - orgânicos e pagos — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxng",
-   "estado": "em curso",
-   "status": "ativo",
-   "cor": "#30a46c",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-24",
-   "lista": "Planejamento & Cronograma",
-   "pai": null,
-   "atualizado": "2026-12-02T14:24:12.723000+00:00"
-  },
-  {
-   "id": "123jpnbeett",
-   "nome": "[Raevo] Webinar",
-   "url": "https://app.clickup.com/t/123jpnbeett",
-   "estado": "em curso",
-   "status": "em andamento",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": null,
-   "lista": "Atividades & Rotinas Comerciais",
-   "pai": null,
-   "atualizado": "2026-11-17T16:01:58.038000+00:00"
-  },
-  {
-   "id": "123jpnbf95m",
-   "nome": "[Raevo] Benchmark Hunter Growth e melhorias do webinar — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbf95m",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-19",
-   "lista": "Planejamento & Cronograma",
-   "pai": null,
-   "atualizado": "2026-11-24T10:31:44.566000+00:00"
-  },
-  {
-   "id": "123jpnbf95q",
-   "nome": "[] 05 · Medir o funil e priorizar a próxima melhoria",
-   "url": "https://app.clickup.com/t/123jpnbf95q",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-25",
-   "lista": "Planejamento & Cronograma",
-   "pai": "[Raevo] Benchmark Hunter Growth e melhorias do webinar — Atendimento Organizado",
-   "atualizado": "2026-11-23T11:25:56.279000+00:00"
-  },
-  {
-   "id": "123jpnbf95t",
-   "nome": "[] 03 · Alinhar aula, aquecimento e acesso",
-   "url": "https://app.clickup.com/t/123jpnbf95t",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-23",
-   "lista": "Planejamento & Cronograma",
-   "pai": "[Raevo] Benchmark Hunter Growth e melhorias do webinar — Atendimento Organizado",
-   "atualizado": "2026-11-28T12:21:01.103000+00:00"
-  },
-  {
-   "id": "123jpnbf95v",
-   "nome": "[] 04 · Adaptar e testar os anúncios existentes",
-   "url": "https://app.clickup.com/t/123jpnbf95v",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-21",
-   "lista": "Planejamento & Cronograma",
-   "pai": "[Raevo] Benchmark Hunter Growth e melhorias do webinar — Atendimento Organizado",
-   "atualizado": "2026-11-23T11:25:56.279000+00:00"
-  },
-  {
-   "id": "123jpnbfcdt",
-   "nome": "[Raevo] Cases reais para o webinar — Dr. Fernando (Espaço Otorrino) + depoimentos",
-   "url": "https://app.clickup.com/t/123jpnbfcdt",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-11-24",
-   "lista": "Planejamento & Cronograma",
-   "pai": "[Raevo] Benchmark Hunter Growth e melhorias do webinar — Atendimento Organizado",
-   "atualizado": "2026-11-23T09:04:19.690000+00:00"
-  },
-  {
-   "id": "123jpnbcxnd",
-   "nome": "[Raevo] LP — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnd",
-   "estado": "feito",
-   "status": "ativo",
-   "cor": "#30a46c",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-10-16",
-   "lista": "Landing Page, Website, Apps e Forms",
-   "pai": null,
-   "atualizado": "2026-12-02T16:22:49.645000+00:00"
-  },
-  {
-   "id": "123jpnbeb5u",
-   "nome": "[Raevo] Corrigir preenchimento dos campos personalizados pelos formulários do webinar",
-   "url": "https://app.clickup.com/t/123jpnbeb5u",
-   "estado": "feito",
-   "status": "descartados",
-   "cor": "#000000",
-   "responsaveis": [
-    "Pedro Raphael"
-   ],
-   "prazo": "2026-11-23",
-   "lista": "Desenvolvimento & Melhorias Produtos/Serviços",
-   "pai": null,
-   "atualizado": "2026-11-23T11:43:25.313000+00:00"
-  },
-  {
-   "id": "123jpnbcxn6",
-   "nome": "[Raevo] Configurar o CRM comercial da campanha — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxn6",
-   "estado": "feito",
-   "status": "concluído",
-   "cor": "#008844",
-   "responsaveis": [
-    "Thiago Viana",
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-10-16",
-   "lista": "CRM",
-   "pai": null,
-   "atualizado": "2026-11-23T09:31:23.304000+00:00"
-  },
-  {
-   "id": "123jpnbcxn7",
-   "nome": "[Raevo] Configurar rastreamento e identificação das origens — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxn7",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#8a817c",
-   "responsaveis": [
-    "Thiago Viana",
-    "Henrique Mocellin Barbosa"
-   ],
-   "prazo": "2026-11-27",
-   "lista": "Trackeamento & Dashboards",
-   "pai": null,
-   "atualizado": "2026-11-23T09:04:23.083000+00:00"
-  },
-  {
-   "id": "123jpnbcxna",
-   "nome": "[Raevo] Preparar grupo, descrição, convite e mensagem de entrada — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxna",
-   "estado": "feito",
-   "status": "finalizada",
-   "cor": "#008844",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-10-16",
-   "lista": "WhatsApp: Números & Infraestrutura",
-   "pai": null,
-   "atualizado": "2026-11-23T09:26:33.858000+00:00"
-  },
-  {
-   "id": "123jpnbcxnb",
-   "nome": "[Raevo] Planejar a sequência de aquecimento do WhatsApp — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnb",
-   "estado": "feito",
-   "status": "complete",
-   "cor": "#008844",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-10-16",
-   "lista": "Scripts & Playbooks",
-   "pai": null,
-   "atualizado": "2026-11-23T11:46:46.852000+00:00"
-  },
-  {
-   "id": "123jpnbe833",
-   "nome": "[Raevo] SDR Webinar",
-   "url": "https://app.clickup.com/t/123jpnbe833",
-   "estado": "em curso",
-   "status": "em andamento",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-02",
-   "lista": "Atividades & Rotinas Comerciais",
-   "pai": null,
-   "atualizado": "2026-11-04T16:16:29.617000+00:00"
-  },
-  {
-   "id": "123jpnbcxnj",
-   "nome": "[Raevo] Criar roteiro e apresentação do webinar — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnj",
-   "estado": "em curso",
-   "status": "planejameto",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Thiago Viana",
-    "Alysson Oliveira"
-   ],
-   "prazo": null,
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-10-19T22:32:27.554000+01:00"
-  },
-  {
-   "id": "123jpnbcxn3",
-   "nome": "[Raevo] Selecionar e organizar estudos de caso — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxn3",
-   "estado": "feito",
-   "status": "concluído",
-   "cor": "#008844",
-   "responsaveis": [
-    "Thiago Viana",
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-10-16",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-23T09:34:45.769000+00:00"
-  },
-  {
-   "id": "123jpnbd91n",
-   "nome": "RAEVO | [Raevo] [Leads] [20.10.26] Webinar  ",
-   "url": "https://app.clickup.com/t/123jpnbd91n",
-   "estado": "em curso",
-   "status": "em veiculação",
-   "cor": "#38b000",
-   "responsaveis": [
-    "Henrique Mocellin Barbosa"
-   ],
-   "prazo": "2026-12-08",
-   "lista": "Gestão de Campanhas",
-   "pai": null,
-   "atualizado": "2026-12-01T17:31:13.542000+00:00"
-  },
-  {
-   "id": "123jpnbf105",
-   "nome": "[Raevo] Anuncios Webinar",
-   "url": "https://app.clickup.com/t/123jpnbf105",
-   "estado": "em curso",
-   "status": "designer & edição",
-   "cor": "#d33d44",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-11-12",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-20T01:58:30.868000+00:00"
-  },
-  {
-   "id": "123jpnbcxnh",
-   "nome": "[Raevo] Produzir anúncios e conteúdos orgânicos — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnh",
-   "estado": "em curso",
-   "status": "planejameto",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Thiago Viana",
-    "Alysson Oliveira",
-    "Pedro Raphael"
-   ],
-   "prazo": "2026-11-24",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-23T08:36:39.817000+00:00"
-  },
-  {
-   "id": "123jpnbevq5",
-   "nome": "[Raevo] Anúncio webinar — problema específico e gargalo (2 versões) | Reels",
-   "url": "https://app.clickup.com/t/123jpnbevq5",
-   "estado": "feito",
-   "status": "em teste",
-   "cor": "#6647f0",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": null,
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-11T14:12:29.054000+00:00"
-  },
-  {
-   "id": "123jpnbf2kw",
-   "nome": "[Raevo] Anúncio webinar — antes e depois (tela + fala) | Vídeo",
-   "url": "https://app.clickup.com/t/123jpnbf2kw",
-   "estado": "pendente",
-   "status": "ideias",
-   "cor": "#8d8d8d",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-12-03",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-23T09:04:24.683000+00:00"
-  },
-  {
-   "id": "123jpnbf5n4",
-   "nome": "[Raevo] Editar vídeo do webinar sobre crescer sem perder o controlo do atendimento",
-   "url": "https://app.clickup.com/t/123jpnbf5n4",
-   "estado": "em curso",
-   "status": "designer & edição",
-   "cor": "#d33d44",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-11-16",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-18T17:22:47.412000+00:00"
-  },
-  {
-   "id": "123jpnbcxne",
-   "nome": "[Raevo] Criar dashboard de acompanhamento dos resultados — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxne",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#8a817c",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-12-04",
-   "lista": "Trackeamento & Dashboards",
-   "pai": null,
-   "atualizado": "2026-11-23T09:04:27.094000+00:00"
-  },
-  {
-   "id": "123jpnbcxnp",
-   "nome": "[Raevo] Consolidar os resultados semanais da campanha — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnp",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-24",
-   "lista": "Relatórios",
-   "pai": null,
-   "atualizado": "2026-11-24T08:58:25.891000+00:00"
-  },
-  {
-   "id": "123jpnbcxnq",
-   "nome": "[Raevo] Registrar aprendizados e definir as próximas ações — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnq",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Thiago Viana",
-    "Henrique Mocellin Barbosa",
-    "Alysson Oliveira"
-   ],
-   "prazo": "2027-01-19",
-   "lista": "Relatórios",
-   "pai": null,
-   "atualizado": "2026-10-19T22:33:06.426000+01:00"
-  },
-  {
-   "id": "123jpnbffbj",
-   "nome": "[Raevo] Subir e otimizar os anúncios R1 e R2 do webinar (teste de ganchos) + medir o funil",
-   "url": "https://app.clickup.com/t/123jpnbffbj",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Henrique Mocellin Barbosa"
-   ],
-   "prazo": "2026-11-27",
-   "lista": "Planejamento & Cronograma",
-   "pai": null,
-   "atualizado": "2026-11-23T16:26:49.287000+00:00"
-  }
- ],
+ "funil": null,
+ "tarefas": [],
  "aquecimento": {
   "pausado": false,
   "mensagens": [
@@ -556,147 +78,119 @@
     "id": "GD1",
     "quando": "2026-11-29T19:00:00+00:00",
     "estado": "saltada",
-    "texto": "*Pergunta rápida para a semana* 👇\n\nOnde é que a vossa clínica perde mais contactos?\n\n1️⃣ A mensagem chega e demora a ter resposta\n2️⃣ A conversa fica a meio, sem ninguém responsável por ela\n3️⃣ A pessoa diz \"vou pensar\" e ninguém volta a falar com ela\n\nRespondam só com o número. Na quinta, às 13h (10h no Brasil), mostro o que fazer em cada um dos casos.",
+    "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h (10h no Brasil), mostro o que fazer em cada caso.",
     "imagens": 0
    },
    {
     "id": "G1",
     "quando": "2026-11-30T10:00:00+00:00",
     "estado": "enviada",
-    "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\n\nPessoal, na quinta-feira, às 13h (10h no Brasil), vou mostrar como uma clínica passou de não medir nada a saber exatamente quantos contactos se tornam consulta e qual é a próxima decisão.\n\nAntes, quando alguém pedia o valor e dizia que ia pensar, isso não ficava registado em lado nenhum. Para retomar, era preciso procurar a conversa no WhatsApp. E ninguém sabia dizer quantos contactos chegavam à marcação.\n\nDepois de cada contacto ganhar uma etapa, um responsável e um próximo passo, a secretária passou a:\n\n• responder primeiro a quem tinha mandado mensagem\n• retomar, etapa a etapa, quem recebeu o valor e ainda não marcou\n• saber, sem depender da memória, quem estava à espera de retorno\n\nE a clínica passou a ver os números: 77% dos contactos encerrados tornaram-se consulta. Com isso, sabe que o atendimento converte bem e que o próximo passo é trazer mais contactos.\n\nNa quinta-feira, às 13h (10h no Brasil), vou abrir uma aula ao vivo a mostrar esta estrutura.\n\nO link será enviado aqui no grupo.",
+    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h (10h no Brasil), mostro como, ao vivo.",
     "imagens": 1
    },
    {
     "id": "GT1",
     "quando": "2026-12-01T12:00:00+00:00",
     "estado": "saltada",
-    "texto": "*Quinta-feira, às 13h (10h no Brasil), aula ao vivo* 🟢\n\nUma clínica que acompanhamos passou a ver isto: 77% dos contactos encerrados tornaram-se consulta.\n\nNão foi com mais anúncios. Foi a dar a cada contacto uma etapa, um responsável e um próximo passo.\n\nNa quinta mostro como montar isso na vossa clínica, com a procura que já têm.\n\n⏰ Quinta, 13h (10h no Brasil), no Google Meet\n❌ Não fica gravada\n\nSe fizer sentido, tragam também quem atende o WhatsApp da clínica: vai ser útil para os dois. Não é obrigatório, e quem vier sozinho também aproveita tudo.\n\nFixem este grupo no topo do WhatsApp para não perderem o link.",
+    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h (10h no Brasil): aula ao vivo.",
     "imagens": 0
    },
    {
     "id": "G2",
     "quando": "2026-12-02T09:00:00+00:00",
     "estado": "enviada",
-    "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\n\nPessoal, amanhã, às 13h (10h no Brasil), vou mostrar como uma clínica passou de não medir nada a saber exatamente quantos contactos se tornam consulta e qual é a próxima decisão.\n\nAntes, quando alguém pedia o valor e dizia que ia pensar, isso não ficava registado em lado nenhum. Para retomar, era preciso procurar a conversa no WhatsApp. E ninguém sabia dizer quantos contactos chegavam à marcação.\n\nDepois de cada contacto ganhar uma etapa, um responsável e um próximo passo, a secretária passou a:\n\n• responder primeiro a quem tinha mandado mensagem\n• retomar, etapa a etapa, quem recebeu o valor e ainda não marcou\n• saber, sem depender da memória, quem estava à espera de retorno\n\nE a clínica passou a ver os números: 77% dos contactos encerrados tornaram-se consulta. Com isso, sabe que o atendimento converte bem e que o próximo passo é trazer mais contactos.\n\nAmanhã, às 13h (10h no Brasil), vou abrir uma aula ao vivo a mostrar esta estrutura.\n\nO link será enviado aqui no grupo.",
-    "imagens": 1
-   },
-   {
-    "id": "G3",
-    "quando": "2026-12-02T16:00:00+00:00",
-    "estado": "enviada",
-    "texto": "Amanhã, às 13h (10h no Brasil), aula ao vivo sobre o caminho do primeiro contacto até à marcação na clínica.\n\nA aula é para clínicas que:\n\n → já recebem pedidos de informação pelo WhatsApp\n → têm alguém responsável pelo atendimento\n → mas nem sempre conseguem ver o que aconteceu a cada contacto depois da primeira mensagem\n\n⏰ Amanhã, às 13h (10h no Brasil), ao vivo no Google Meet",
+    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h (10h no Brasil), mostro o resto ao vivo.",
     "imagens": 0
    },
    {
     "id": "G4",
     "quando": "2026-12-02T21:00:00+00:00",
     "estado": "agendada",
-    "texto": "Amanhã, às 13h (10h no Brasil), vou mostrar na prática como organizar o atendimento da clínica desde o primeiro contacto até à marcação.\n\nVou mostrar:\n\n• Como tornar visível o que acontece depois de o contacto chegar.\n• Como a equipa participa na mudança sem precisar de perceber de tecnologia.\n• Como encaixar isto na rotina real da clínica.\n• Que métricas acompanhar em cada etapa.\n\nNão é preciso mais procura para começar. É preciso ver o que acontece à que já chega.\n\nSe fizer sentido, tragam também quem atende o WhatsApp da clínica: vai ser útil para os dois. Não é obrigatório, e quem vier sozinho também aproveita tudo.\n\n⏰ Até amanhã, às 13h (10h no Brasil).",
+    "texto": "Amanhã, 13h (10h no Brasil), aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
    },
    {
     "id": "G5",
     "quando": "2026-12-03T09:30:00+00:00",
     "estado": "agendada",
-    "texto": "Antes:\nA clínica não sabia quantos contactos se tornavam consulta. Quando alguém pedia o valor e dizia que ia pensar, a secretária tinha de se lembrar ou procurar a conversa no WhatsApp.\n\nDepois:\nCada contacto numa etapa, com um responsável e um próximo passo. E a clínica passou a ver os números 👆\n\nDe 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\nSó este mês, 129 contactos ganhos e 37 perdidos.\n\nA melhor parte é que agora ela sabe o que fazer a seguir.\n\nResultado?\n\n- Sabe em que etapa os contactos param.\n- Sabe o que é prioritário no dia.\n- Sabe qual é a próxima decisão: com o atendimento a converter bem, o passo seguinte é investir para trazer mais contactos.\n\n⏰ Hoje, às 13h (10h no Brasil), vou mostrar a lógica por trás disto e como aplicar na clínica de vocês.\n\nAté às 13h!",
-    "imagens": 2
-   },
-   {
-    "id": "G6",
-    "quando": "2026-12-03T10:30:00+00:00",
-    "estado": "agendada",
-    "texto": "Pior do que não ter procura é a clínica receber o contacto, responder… e esse contacto perder-se pelo caminho.\n\nE o pior de tudo: muitas vezes a pessoa ainda queria marcar.\n\nPediu o valor, disse que ia pensar, e ninguém voltou a falar com ela. Não por falta de vontade da equipa, mas porque ninguém sabia em que etapa estava nem qual era o próximo passo.\n\nNão se trata só de receber mais mensagens. Trata-se de cada contacto que já chega ter um caminho até à marcação.\n\nE é exatamente isso que vou mostrar hoje, às 13h (10h no Brasil)!",
-    "imagens": 0
+    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h (10h no Brasil) mostro como lá chegaram.",
+    "imagens": 1
    },
    {
     "id": "G7",
     "quando": "2026-12-03T12:00:00+00:00",
     "estado": "agendada",
-    "texto": "⏰ FALTA 1 HORA\n\nSe ainda acham que o problema é:\n- receber mais mensagens\n- investir mais em anúncios\n- ou contratar mais alguém para o atendimento\n\nTalvez estejam a olhar para o sítio errado!\n\nNão adianta chegarem mais contactos se ninguém sabe em que etapa está cada um e qual é o próximo passo.\n\nO que falta não é só volume, é um caminho claro desde o primeiro contacto até à marcação.\n\nÀs 13h (10h no Brasil) vou abrir esse caminho e mostrar como organizar isto na prática.\n\nSem teoria e sem rodeios.\n\nATÉ ÀS 13H",
+    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h (10h no Brasil): onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
     "imagens": 0
    },
    {
     "id": "G8",
     "quando": "2026-12-03T12:40:00+00:00",
     "estado": "agendada",
-    "texto": "SALA ABERTA!\nhttps://meet.google.com/ehy-eymf-bpj\n\nÀs 13h (10h no Brasil) vou mostrar como organizar o caminho do primeiro contacto até à marcação na clínica de vocês.\n\nLEMBRETE: é uma aula gratuita e prática!\n\nhttps://meet.google.com/ehy-eymf-bpj\n\nCOMEÇAMOS ÀS 13H!",
-    "imagens": 0
-   },
-   {
-    "id": "G9",
-    "quando": "2026-12-03T12:55:00+00:00",
-    "estado": "agendada",
-    "texto": "🔴 AO VIVO AGORA!\n\nSe querem perceber como há clínicas a:\n\n• responder com mais rapidez\n• saber quem precisa de retorno\n• levar mais contactos até à marcação\n\n👉 Entrem agora: https://meet.google.com/ehy-eymf-bpj\n\nA aula é direta ao assunto, sem rodeios!",
+    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h (10h no Brasil).",
     "imagens": 0
    },
    {
     "id": "G10",
     "quando": "2026-12-03T13:05:00+00:00",
     "estado": "agendada",
-    "texto": "JÁ ESTOU A PARTILHAR O ECRÃ!\n\nA aula é direta ao assunto, sem rodeios!\n\nJá estou a mostrar o caminho do primeiro contacto até à marcação e onde os contactos costumam ficar parados.\n\nCarreguem no link e entrem na aula:\nhttps://meet.google.com/ehy-eymf-bpj",
+    "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
    {
     "id": "G11",
     "quando": "2026-12-03T13:15:00+00:00",
     "estado": "agendada",
-    "texto": "🤷‍♂️ Ainda vão a tempo!\n\nA MELHOR PARTE DA AULA VAI COMEÇAR AGORA!\n\nEstou a mostrar na prática como organizar as etapas do atendimento!\n\n👇 Carreguem no link abaixo e entrem na aula:\nhttps://meet.google.com/ehy-eymf-bpj\n\nAinda vão a tempo!",
+    "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
    {
     "id": "GP1",
     "quando": "2026-12-03T16:00:00+00:00",
     "estado": "agendada",
-    "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta. É isto que acontece quando cada contacto tem uma etapa, um responsável e um próximo passo.\n\nHoje fiz a aula ao vivo sobre o caminho do primeiro contacto até à marcação na clínica.\n\nE se não conseguiu assistir, separei um vídeo curto que resume toda a estrutura.\n\nNo vídeo mostro:\n• Como mapear o caminho do primeiro contacto até à marcação\n• Em que etapas os contactos costumam ficar parados\n• Que métricas acompanhar em cada passagem\n• Como começar a medir na clínica de vocês\n\n📺 Vejam aqui:\nhttps://youtu.be/yyNTtEvTo_E",
-    "imagens": 1
+    "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
+    "imagens": 0
    },
    {
     "id": "GS1",
     "quando": "2026-12-04T12:00:00+00:00",
     "estado": "agendada",
-    "texto": "*Para quem não conseguiu estar ontem* 👇\n\nNa aula mostrei as 3 passagens onde a clínica perde pacientes sem dar por isso:\n\n1. Primeira resposta: a mensagem chega e ninguém sabe se ainda está à espera\n2. Continuidade: a conversa fica sem dono e sem próximo passo\n3. Retomada: a pessoa diz \"vou pensar\" e ninguém volta a falar com ela\n\nSe quiserem ver em qual delas a vossa clínica está a perder mais, marquem aqui uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
+    "texto": "Para quem entrou esta semana 👇\n\n📄 Guia com mensagens prontas para a secretária: primeiro contacto, preço, quem não responde e lembretes.\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nPróxima aula: quinta, 13h (10h no Brasil).",
     "imagens": 0
    },
    {
     "id": "GSa1",
     "quando": "2026-12-05T11:00:00+00:00",
     "estado": "agendada",
-    "texto": "*Teste de 5 minutos para fazer hoje* ⏱️\n\nAbram o WhatsApp da clínica e contem:\n\n→ quantas pessoas pediram o valor esta semana\n→ quantas dessas marcaram\n→ quantas ficaram sem resposta depois do \"vou pensar\"\n\nSe o terceiro número não for zero, há pacientes à espera de alguém que volte a falar com eles.\n\nRespondam aqui com o número que encontraram 👇",
+    "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
     "imagens": 0
    },
    {
     "id": "GD1",
     "quando": "2026-12-06T19:00:00+00:00",
     "estado": "agendada",
-    "texto": "*Pergunta rápida para a semana* 👇\n\nOnde é que a vossa clínica perde mais contactos?\n\n1️⃣ A mensagem chega e demora a ter resposta\n2️⃣ A conversa fica a meio, sem ninguém responsável por ela\n3️⃣ A pessoa diz \"vou pensar\" e ninguém volta a falar com ela\n\nRespondam só com o número. Na quinta, às 13h (10h no Brasil), mostro o que fazer em cada um dos casos.",
+    "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h (10h no Brasil), mostro o que fazer em cada caso.",
     "imagens": 0
    },
    {
     "id": "G1",
     "quando": "2026-12-07T10:00:00+00:00",
     "estado": "agendada",
-    "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\n\nPessoal, na quinta-feira, às 13h (10h no Brasil), vou mostrar como uma clínica passou de não medir nada a saber exatamente quantos contactos se tornam consulta e qual é a próxima decisão.\n\nAntes, quando alguém pedia o valor e dizia que ia pensar, isso não ficava registado em lado nenhum. Para retomar, era preciso procurar a conversa no WhatsApp. E ninguém sabia dizer quantos contactos chegavam à marcação.\n\nDepois de cada contacto ganhar uma etapa, um responsável e um próximo passo, a secretária passou a:\n\n• responder primeiro a quem tinha mandado mensagem\n• retomar, etapa a etapa, quem recebeu o valor e ainda não marcou\n• saber, sem depender da memória, quem estava à espera de retorno\n\nE a clínica passou a ver os números: 77% dos contactos encerrados tornaram-se consulta. Com isso, sabe que o atendimento converte bem e que o próximo passo é trazer mais contactos.\n\nNa quinta-feira, às 13h (10h no Brasil), vou abrir uma aula ao vivo a mostrar esta estrutura.\n\nO link será enviado aqui no grupo.",
+    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h (10h no Brasil), mostro como, ao vivo.",
     "imagens": 1
    },
    {
     "id": "GT1",
     "quando": "2026-12-08T12:00:00+00:00",
     "estado": "agendada",
-    "texto": "*Quinta-feira, às 13h (10h no Brasil), aula ao vivo* 🟢\n\nUma clínica que acompanhamos passou a ver isto: 77% dos contactos encerrados tornaram-se consulta.\n\nNão foi com mais anúncios. Foi a dar a cada contacto uma etapa, um responsável e um próximo passo.\n\nNa quinta mostro como montar isso na vossa clínica, com a procura que já têm.\n\n⏰ Quinta, 13h (10h no Brasil), no Google Meet\n❌ Não fica gravada\n\nSe fizer sentido, tragam também quem atende o WhatsApp da clínica: vai ser útil para os dois. Não é obrigatório, e quem vier sozinho também aproveita tudo.\n\nFixem este grupo no topo do WhatsApp para não perderem o link.",
+    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h (10h no Brasil): aula ao vivo.",
     "imagens": 0
    },
    {
     "id": "G2",
     "quando": "2026-12-09T09:00:00+00:00",
     "estado": "agendada",
-    "texto": "👆 De 64 contactos que chegaram ao fim do processo, 49 tornaram-se consulta.\n\nPessoal, amanhã, às 13h (10h no Brasil), vou mostrar como uma clínica passou de não medir nada a saber exatamente quantos contactos se tornam consulta e qual é a próxima decisão.\n\nAntes, quando alguém pedia o valor e dizia que ia pensar, isso não ficava registado em lado nenhum. Para retomar, era preciso procurar a conversa no WhatsApp. E ninguém sabia dizer quantos contactos chegavam à marcação.\n\nDepois de cada contacto ganhar uma etapa, um responsável e um próximo passo, a secretária passou a:\n\n• responder primeiro a quem tinha mandado mensagem\n• retomar, etapa a etapa, quem recebeu o valor e ainda não marcou\n• saber, sem depender da memória, quem estava à espera de retorno\n\nE a clínica passou a ver os números: 77% dos contactos encerrados tornaram-se consulta. Com isso, sabe que o atendimento converte bem e que o próximo passo é trazer mais contactos.\n\nAmanhã, às 13h (10h no Brasil), vou abrir uma aula ao vivo a mostrar esta estrutura.\n\nO link será enviado aqui no grupo.",
-    "imagens": 1
-   },
-   {
-    "id": "G3",
-    "quando": "2026-12-09T16:00:00+00:00",
-    "estado": "agendada",
-    "texto": "Amanhã, às 13h (10h no Brasil), aula ao vivo sobre o caminho do primeiro contacto até à marcação na clínica.\n\nA aula é para clínicas que:\n\n → já recebem pedidos de informação pelo WhatsApp\n → têm alguém responsável pelo atendimento\n → mas nem sempre conseguem ver o que aconteceu a cada contacto depois da primeira mensagem\n\n⏰ Amanhã, às 13h (10h no Brasil), ao vivo no Google Meet",
+    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h (10h no Brasil), mostro o resto ao vivo.",
     "imagens": 0
    }
   ],
@@ -709,11 +203,7 @@
    "2026-12-02 16:03 ENVIADA G3: id 134062"
   ]
  },
- "timer": {
-  "id": "123jpnbg4u3",
-  "nome": "[Raevo] Aquecimento do grupo da aula: mensagens curtas, vídeos em bolinha e guia da secretária",
-  "desde": "2026-12-02T17:04+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 117,
