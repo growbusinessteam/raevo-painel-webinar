@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T21:08+00:00",
+ "gerado_em": "2026-12-02T22:08+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -98,7 +98,7 @@
    {
     "id": "G4",
     "quando": "2026-12-02T21:00:00+00:00",
-    "estado": "agendada",
+    "estado": "saltada",
     "texto": "Amanhã, 13h (10h no Brasil), aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
    },
@@ -195,12 +195,12 @@
    }
   ],
   "ultimos_registos": [
-   "2026-12-01 12:14 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-12-01 12:19 ERRO GT1: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-12-01 12:24 SALTADA GT1 (25 min depois da hora)",
-   "2026-12-02 09:08 ENVIADA G2: id 133475",
    "2026-12-02 16:03 ENVIADA G3: id 134062",
-   "2026-12-02 21:03 ERRO G4: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+   "2026-12-02 21:03 ERRO G4: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-02 21:08 ERRO G4: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-02 21:13 ERRO G4: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-02 21:18 ERRO G4: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "2026-12-02 21:23 SALTADA G4 (24 min depois da hora)"
   ]
  },
  "timer": null,
