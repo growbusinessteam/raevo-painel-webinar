@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-03T13:11+00:00",
+ "gerado_em": "2026-12-03T14:12+00:00",
  "aula": {
-  "proxima": "2026-12-03T13:00:00+00:00",
+  "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
  },
  "links": [
@@ -81,7 +81,7 @@
   },
   {
    "etapa": "Diagnóstico agendado",
-   "total": 0
+   "total": 1
   },
   {
    "etapa": "Diagnóstico realizado",
@@ -604,7 +604,7 @@
    {
     "id": "G11",
     "quando": "2026-12-03T13:15:00+00:00",
-    "estado": "agendada",
+    "estado": "enviada",
     "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
@@ -691,15 +691,22 @@
     "estado": "agendada",
     "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
+   },
+   {
+    "id": "G11",
+    "quando": "2026-12-10T13:15:00+00:00",
+    "estado": "agendada",
+    "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-03 12:14 ERRO G7: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
    "2026-12-03 12:19 ERRO G7: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
    "2026-12-03 12:24 SALTADA G7 (25 min depois da hora)",
    "2026-12-03 12:44 ERRO G8: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
    "2026-12-03 12:49 ENVIADA G8: id 135063",
-   "2026-12-03 13:09 ENVIADA G10: id 135148"
+   "2026-12-03 13:09 ENVIADA G10: id 135148",
+   "2026-12-03 13:19 ENVIADA G11: id 135164"
   ]
  },
  "timer": null,
