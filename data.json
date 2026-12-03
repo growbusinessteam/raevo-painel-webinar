@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T15:12+00:00",
+ "gerado_em": "2026-12-03T16:12+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -220,15 +220,22 @@
     "estado": "agendada",
     "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
+   },
+   {
+    "id": "GP1",
+    "quando": "2026-12-10T16:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-03 12:19 ERRO G7: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
-   "2026-12-03 12:24 SALTADA G7 (25 min depois da hora)",
-   "2026-12-03 12:44 ERRO G8: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
    "2026-12-03 12:49 ENVIADA G8: id 135063",
    "2026-12-03 13:09 ENVIADA G10: id 135148",
-   "2026-12-03 13:19 ENVIADA G11: id 135164"
+   "2026-12-03 13:19 ENVIADA G11: id 135164",
+   "2026-12-03 16:00 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
+   "2026-12-03 16:05 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
+   "2026-12-03 16:10 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7."
   ]
  },
  "timer": null,
