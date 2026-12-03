@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T10:10+00:00",
+ "gerado_em": "2026-12-03T11:10+00:00",
  "aula": {
   "proxima": "2026-12-03T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -673,19 +673,15 @@
    }
   ],
   "ultimos_registos": [
-   "2026-12-02 21:23 SALTADA G4 (24 min depois da hora)",
    "2026-12-03 09:34 ERRO G5: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-12-03 09:39 ERRO G5: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-12-03 09:44 ERRO G5: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "2026-12-03 09:49 ERRO G5: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "2026-12-03 09:54 SALTADA G5 (25 min depois da hora)"
+   "2026-12-03 09:54 SALTADA G5 (25 min depois da hora)",
+   "2026-12-03 10:23 TESTE G5 -> conversa 1206: id 134789"
   ]
  },
- "timer": {
-  "id": "123jpnbf8jp",
-  "nome": "[Raevo] Comercial: prospecção, ligações, e-mails e follow-ups",
-  "desde": "2026-12-03T10:06+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 117,
@@ -744,7 +740,7 @@
     },
     "v2-abertura": {
      "enviados": 117,
-     "convite_no_dia": 15,
+     "convite_no_dia": 22,
      "sem_resposta": 16,
      "resp_abertura": 45,
      "convite_apos_resposta": 45,
@@ -753,7 +749,7 @@
      "aguardando": 77,
      "nao": 5,
      "taxa_resposta": 0.385,
-     "taxa_sim_convidados": 0.233,
+     "taxa_sim_convidados": 0.209,
      "taxa_ponta_a_ponta": 0.12
     }
    }
