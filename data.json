@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T16:27+00:00",
+ "gerado_em": "2026-12-04T17:29+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -69,7 +69,7 @@
  "funil": [
   {
    "etapa": "Respondeu Formulário",
-   "total": 6
+   "total": 7
   },
   {
    "etapa": "Entrou no Grupo",
@@ -716,19 +716,15 @@
    "2026-12-04 12:21 SALTADA GS1 (21 min depois da hora)"
   ]
  },
- "timer": {
-  "id": "86c4t1pp3",
-  "nome": "[Dra. Carla Barata] - Assessoria",
-  "desde": "2026-12-04T15:24+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
-  "enviados": 144,
-  "sim": 15,
-  "nao": 6,
+  "enviados": 151,
+  "sim": 16,
+  "nao": 7,
   "outras_respostas": 6,
   "sem_resposta": 29,
-  "a_aguardar": 88,
+  "a_aguardar": 93,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -756,9 +752,9 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 44,
-    "sim": 2,
-    "responderam": 5
+    "enviados": 51,
+    "sim": 3,
+    "responderam": 7
    }
   },
   "funil_por_versao": {
@@ -778,18 +774,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 144,
+     "enviados": 151,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 53,
-     "convite_apos_resposta": 53,
-     "sim": 15,
+     "resp_abertura": 57,
+     "convite_apos_resposta": 57,
+     "sim": 16,
      "outra": 6,
-     "aguardando": 88,
-     "nao": 6,
-     "taxa_resposta": 0.368,
-     "taxa_sim_convidados": 0.195,
-     "taxa_ponta_a_ponta": 0.104
+     "aguardando": 93,
+     "nao": 7,
+     "taxa_resposta": 0.377,
+     "taxa_sim_convidados": 0.198,
+     "taxa_ponta_a_ponta": 0.106
     }
    }
   }
