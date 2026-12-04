@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T14:25+00:00",
+ "gerado_em": "2026-12-04T15:26+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -717,18 +717,18 @@
   ]
  },
  "timer": {
-  "id": "123jpnbftzg",
-  "nome": "[Idelson & Rosane] Mensalidade IA Viana Med · Out/2026 · R$ 500 (atrasada)",
-  "desde": "2026-12-04T14:24+00:00"
+  "id": "86c4t1pp3",
+  "nome": "[Dra. Carla Barata] - Assessoria",
+  "desde": "2026-12-04T15:24+00:00"
  },
  "convites": {
   "lista": 241,
-  "enviados": 124,
+  "enviados": 133,
   "sim": 15,
   "nao": 6,
-  "outras_respostas": 5,
+  "outras_respostas": 6,
   "sem_resposta": 29,
-  "a_aguardar": 69,
+  "a_aguardar": 77,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -756,9 +756,9 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 24,
+    "enviados": 33,
     "sim": 2,
-    "responderam": 4
+    "responderam": 5
    }
   },
   "funil_por_versao": {
@@ -778,18 +778,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 124,
+     "enviados": 133,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 47,
-     "convite_apos_resposta": 47,
+     "resp_abertura": 51,
+     "convite_apos_resposta": 51,
      "sim": 15,
-     "outra": 5,
-     "aguardando": 69,
+     "outra": 6,
+     "aguardando": 77,
      "nao": 6,
-     "taxa_resposta": 0.379,
-     "taxa_sim_convidados": 0.211,
-     "taxa_ponta_a_ponta": 0.121
+     "taxa_resposta": 0.383,
+     "taxa_sim_convidados": 0.2,
+     "taxa_ponta_a_ponta": 0.113
     }
    }
   }
