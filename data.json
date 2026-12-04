@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T13:23+00:00",
+ "gerado_em": "2026-12-04T14:25+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -717,18 +717,18 @@
   ]
  },
  "timer": {
-  "id": "123jpnbg7x6",
-  "nome": "[Raevo] Instagram e grupo da aula a entrar sozinhos no CRM como leads",
-  "desde": "2026-12-04T13:18+00:00"
+  "id": "123jpnbftzg",
+  "nome": "[Idelson & Rosane] Mensalidade IA Viana Med · Out/2026 · R$ 500 (atrasada)",
+  "desde": "2026-12-04T14:24+00:00"
  },
  "convites": {
   "lista": 241,
-  "enviados": 120,
+  "enviados": 124,
   "sim": 15,
-  "nao": 5,
+  "nao": 6,
   "outras_respostas": 5,
   "sem_resposta": 29,
-  "a_aguardar": 66,
+  "a_aguardar": 69,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -750,13 +750,13 @@
    },
    "ebook": {
     "total": 66,
-    "enviados": 63,
+    "enviados": 64,
     "sim": 10,
-    "responderam": 15
+    "responderam": 16
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 21,
+    "enviados": 24,
     "sim": 2,
     "responderam": 4
    }
@@ -778,18 +778,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 120,
+     "enviados": 124,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 46,
-     "convite_apos_resposta": 46,
+     "resp_abertura": 47,
+     "convite_apos_resposta": 47,
      "sim": 15,
      "outra": 5,
-     "aguardando": 66,
-     "nao": 5,
-     "taxa_resposta": 0.383,
-     "taxa_sim_convidados": 0.214,
-     "taxa_ponta_a_ponta": 0.125
+     "aguardando": 69,
+     "nao": 6,
+     "taxa_resposta": 0.379,
+     "taxa_sim_convidados": 0.211,
+     "taxa_ponta_a_ponta": 0.121
     }
    }
   }
