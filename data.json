@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T10:21+00:00",
+ "gerado_em": "2026-12-04T11:22+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -163,7 +163,7 @@
    "prazo": "2026-11-24",
    "lista": "Planejamento & Cronograma",
    "pai": null,
-   "atualizado": "2026-12-02T14:24:12.723000+00:00"
+   "atualizado": "2026-12-04T11:03:26.099000+00:00"
   },
   {
    "id": "123jpnbeett",
@@ -556,42 +556,42 @@
     "id": "GT1",
     "quando": "2026-12-01T12:00:00+00:00",
     "estado": "saltada",
-    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h (10h no Brasil): aula ao vivo.",
+    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
     "imagens": 0
    },
    {
     "id": "G2",
     "quando": "2026-12-02T09:00:00+00:00",
     "estado": "enviada",
-    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h (10h no Brasil), mostro o resto ao vivo.",
+    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
     "imagens": 0
    },
    {
     "id": "G4",
     "quando": "2026-12-02T21:00:00+00:00",
     "estado": "saltada",
-    "texto": "Amanhã, 13h (10h no Brasil), aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
+    "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
    },
    {
     "id": "G5",
     "quando": "2026-12-03T09:30:00+00:00",
     "estado": "saltada",
-    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h (10h no Brasil) mostro como lá chegaram.",
+    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
     "imagens": 1
    },
    {
     "id": "G7",
     "quando": "2026-12-03T12:00:00+00:00",
     "estado": "saltada",
-    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h (10h no Brasil): onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
+    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
     "imagens": 0
    },
    {
     "id": "G8",
     "quando": "2026-12-03T12:40:00+00:00",
     "estado": "enviada",
-    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h (10h no Brasil).",
+    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
     "imagens": 0
    },
    {
@@ -619,7 +619,7 @@
     "id": "GS1",
     "quando": "2026-12-04T12:00:00+00:00",
     "estado": "agendada",
-    "texto": "Para quem entrou esta semana 👇\n\n📄 Guia com mensagens prontas para a secretária: primeiro contacto, preço, quem não responde e lembretes.\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nPróxima aula: quinta, 13h (10h no Brasil).",
+    "texto": "Para quem entrou esta semana 👇\n\n📄 Guia com mensagens prontas para a secretária: primeiro contacto, preço, quem não responde e lembretes.\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nPróxima aula: quinta, 13h 🇵🇹 / 10h 🇧🇷.",
     "imagens": 0
    },
    {
@@ -633,56 +633,56 @@
     "id": "GD1",
     "quando": "2026-12-06T19:00:00+00:00",
     "estado": "agendada",
-    "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h (10h no Brasil), mostro o que fazer em cada caso.",
+    "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
     "imagens": 0
    },
    {
     "id": "G1",
     "quando": "2026-12-07T10:00:00+00:00",
     "estado": "agendada",
-    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h (10h no Brasil), mostro como, ao vivo.",
+    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
     "imagens": 1
    },
    {
     "id": "GT1",
     "quando": "2026-12-08T12:00:00+00:00",
     "estado": "agendada",
-    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h (10h no Brasil): aula ao vivo.",
+    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
     "imagens": 0
    },
    {
     "id": "G2",
     "quando": "2026-12-09T09:00:00+00:00",
     "estado": "agendada",
-    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h (10h no Brasil), mostro o resto ao vivo.",
+    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
     "imagens": 0
    },
    {
     "id": "G4",
     "quando": "2026-12-09T21:00:00+00:00",
     "estado": "agendada",
-    "texto": "Amanhã, 13h (10h no Brasil), aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
+    "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
    },
    {
     "id": "G5",
     "quando": "2026-12-10T09:30:00+00:00",
     "estado": "agendada",
-    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h (10h no Brasil) mostro como lá chegaram.",
+    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
     "imagens": 1
    },
    {
     "id": "G7",
     "quando": "2026-12-10T12:00:00+00:00",
     "estado": "agendada",
-    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h (10h no Brasil): onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
+    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
     "imagens": 0
    },
    {
     "id": "G8",
     "quando": "2026-12-10T12:40:00+00:00",
     "estado": "agendada",
-    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h (10h no Brasil).",
+    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
     "imagens": 0
    },
    {
@@ -708,18 +708,18 @@
    }
   ],
   "ultimos_registos": [
-   "2026-12-03 13:19 ENVIADA G11: id 135164",
-   "2026-12-03 16:00 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
-   "2026-12-03 16:05 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
-   "2026-12-03 16:10 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
-   "2026-12-03 16:15 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: W1YyT2PfM76w7T1cUaPhQRmo', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
-   "2026-12-03 16:20 SALTADA GP1 (20 min depois da hora)"
+   "2026-12-03 16:00 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: ***', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
+   "2026-12-03 16:05 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: ***', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
+   "2026-12-03 16:10 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: ***', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
+   "2026-12-03 16:15 ERRO GP1: Command '['curl', '-sS', '--fail', '--max-time', '60', '--resolve', 'crm.raevo.io:443:179.199.155.160', '-X', 'POST', '--data-binary', '@-', '-H', 'api_access_token: ***', '-H', 'Content-Type: application/json', 'https://crm.raevo.io/api/v1/accounts/1/conversations/1206/messages']' returned non-zero exit status 7.",
+   "2026-12-03 16:20 SALTADA GP1 (20 min depois da hora)",
+   "2026-12-04 11:19 TESTE GP1 -> conversa 1206: id 136134"
   ]
  },
  "timer": {
-  "id": "123jpnbfzyf",
-  "nome": "[DS Fitness] Apresentar IA que atende e move o lead no funil (Kommo ou Raevo)",
-  "desde": "2026-12-04T10:18+00:00"
+  "id": "123jpnbg550",
+  "nome": "[Raevo] Gravar e enviar os vídeos em bolinha do grupo da aula (semana de 07/12)",
+  "desde": "2026-12-04T11:10+00:00"
  },
  "convites": {
   "lista": 241,
