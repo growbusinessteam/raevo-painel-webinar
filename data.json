@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T20:22+00:00",
+ "gerado_em": "2026-12-05T21:23+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -65,45 +65,10 @@
    "caminho": "docs/mensagens-grupo-privado.md"
   }
  ],
- "erros": [],
- "funil": [
-  {
-   "etapa": "Respondeu Formulário",
-   "total": 7
-  },
-  {
-   "etapa": "Entrou no Grupo",
-   "total": 29
-  },
-  {
-   "etapa": "Compareceu Webinar",
-   "total": 0
-  },
-  {
-   "etapa": "Diagnóstico agendado",
-   "total": 1
-  },
-  {
-   "etapa": "Diagnóstico realizado",
-   "total": 0
-  },
-  {
-   "etapa": "Recebeu Oferta",
-   "total": 0
-  },
-  {
-   "etapa": "Contrato e Pagamento",
-   "total": 0
-  },
-  {
-   "etapa": "Ganha",
-   "total": 0
-  },
-  {
-   "etapa": "Perdida",
-   "total": 1
-  }
+ "erros": [
+  "funil: HTTP Error 404: Not Found"
  ],
+ "funil": null,
  "tarefas": [
   {
    "id": "123jpnbcxnv",
@@ -552,13 +517,6 @@
  "aquecimento": {
   "pausado": false,
   "mensagens": [
-   {
-    "id": "G4",
-    "quando": "2026-12-02T21:00:00+00:00",
-    "estado": "saltada",
-    "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
-    "imagens": 0
-   },
    {
     "id": "G5",
     "quando": "2026-12-03T09:30:00+00:00",
