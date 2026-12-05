@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T09:34+00:00",
+ "gerado_em": "2026-12-05T11:49+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -133,7 +133,7 @@
    {
     "id": "GSa1",
     "quando": "2026-12-05T11:00:00+00:00",
-    "estado": "agendada",
+    "estado": "saltada",
     "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
     "imagens": 0
    },
@@ -220,15 +220,22 @@
     "estado": "agendada",
     "texto": "Para quem entrou esta semana 👇\n\n📄 Guia com mensagens prontas para a secretária: primeiro contacto, preço, quem não responde e lembretes.\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nPróxima aula: quinta, 13h 🇵🇹 / 10h 🇧🇷.",
     "imagens": 0
+   },
+   {
+    "id": "GSa1",
+    "quando": "2026-12-12T11:00:00+00:00",
+    "estado": "agendada",
+    "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-04 11:19 TESTE GP1 -> conversa 1206: id 136134",
-   "2026-12-04 12:01 ERRO GS1: curl saiu com 7 (sem rede?)",
-   "2026-12-04 12:06 ERRO GS1: curl saiu com 7 (sem rede?)",
-   "2026-12-04 12:11 ERRO GS1: curl saiu com 7 (sem rede?)",
-   "2026-12-04 12:16 ERRO GS1: curl saiu com 7 (sem rede?)",
-   "2026-12-04 12:21 SALTADA GS1 (21 min depois da hora)"
+   "2026-12-04 12:21 SALTADA GS1 (21 min depois da hora)",
+   "2026-12-05 11:02 ERRO GSa1: curl saiu com 7 (sem rede?)",
+   "2026-12-05 11:07 ERRO GSa1: curl saiu com 7 (sem rede?)",
+   "2026-12-05 11:13 ERRO GSa1: curl saiu com 7 (sem rede?)",
+   "2026-12-05 11:18 ERRO GSa1: curl saiu com 7 (sem rede?)",
+   "2026-12-05 11:23 SALTADA GSa1 (23 min depois da hora)"
   ]
  },
  "timer": null,
