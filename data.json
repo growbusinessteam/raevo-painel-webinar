@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T13:25+00:00",
+ "gerado_em": "2026-12-06T16:25+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -74,13 +74,6 @@
  "aquecimento": {
   "pausado": false,
   "mensagens": [
-   {
-    "id": "GP1",
-    "quando": "2026-12-03T16:00:00+00:00",
-    "estado": "saltada",
-    "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
-    "imagens": 0
-   },
    {
     "id": "GS1",
     "quando": "2026-12-04T12:00:00+00:00",
