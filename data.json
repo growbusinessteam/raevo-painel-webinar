@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T12:25+00:00",
+ "gerado_em": "2026-12-06T13:25+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -74,27 +74,6 @@
  "aquecimento": {
   "pausado": false,
   "mensagens": [
-   {
-    "id": "G8",
-    "quando": "2026-12-03T12:40:00+00:00",
-    "estado": "enviada",
-    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
-    "imagens": 0
-   },
-   {
-    "id": "G10",
-    "quando": "2026-12-03T13:05:00+00:00",
-    "estado": "enviada",
-    "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
-    "imagens": 0
-   },
-   {
-    "id": "G11",
-    "quando": "2026-12-03T13:15:00+00:00",
-    "estado": "enviada",
-    "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
-    "imagens": 0
-   },
    {
     "id": "GP1",
     "quando": "2026-12-03T16:00:00+00:00",
