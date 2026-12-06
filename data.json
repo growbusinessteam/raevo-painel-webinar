@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T08:23+00:00",
+ "gerado_em": "2026-12-06T09:23+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -709,11 +709,7 @@
    "2026-12-05 11:23 SALTADA GSa1 (23 min depois da hora)"
   ]
  },
- "timer": {
-  "id": "123jpnbg4u9",
-  "nome": "[Alysson] Lote 1 — vídeos 01, 03 e 05 do PDF do Henrique (gravar até 04/12) | Reels orgânico + anúncio",
-  "desde": "2026-12-06T08:12+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 153,
