@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T16:25+00:00",
+ "gerado_em": "2026-12-06T19:25+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -91,7 +91,7 @@
    {
     "id": "GD1",
     "quando": "2026-12-06T19:00:00+00:00",
-    "estado": "agendada",
+    "estado": "saltada",
     "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
     "imagens": 0
    },
@@ -178,15 +178,22 @@
     "estado": "agendada",
     "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
     "imagens": 0
+   },
+   {
+    "id": "GD1",
+    "quando": "2026-12-13T19:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-04 12:21 SALTADA GS1 (21 min depois da hora)",
-   "2026-12-05 11:02 ERRO GSa1: curl saiu com 7 (sem rede?)",
-   "2026-12-05 11:07 ERRO GSa1: curl saiu com 7 (sem rede?)",
-   "2026-12-05 11:13 ERRO GSa1: curl saiu com 7 (sem rede?)",
-   "2026-12-05 11:18 ERRO GSa1: curl saiu com 7 (sem rede?)",
-   "2026-12-05 11:23 SALTADA GSa1 (23 min depois da hora)"
+   "2026-12-05 11:23 SALTADA GSa1 (23 min depois da hora)",
+   "2026-12-06 19:01 ERRO GD1: curl saiu com 7 (sem rede?)",
+   "2026-12-06 19:06 ERRO GD1: curl saiu com 7 (sem rede?)",
+   "2026-12-06 19:11 ERRO GD1: curl saiu com 7 (sem rede?)",
+   "2026-12-06 19:16 ERRO GD1: curl saiu com 7 (sem rede?)",
+   "2026-12-06 19:21 SALTADA GD1 (21 min depois da hora)"
   ]
  },
  "timer": null,
