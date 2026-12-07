@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T09:39+00:00",
+ "gerado_em": "2026-12-07T10:41+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -576,7 +576,7 @@
    {
     "id": "G1",
     "quando": "2026-12-07T10:00:00+00:00",
-    "estado": "agendada",
+    "estado": "enviada",
     "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
     "imagens": 1
    },
@@ -663,15 +663,22 @@
     "estado": "agendada",
     "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
     "imagens": 0
+   },
+   {
+    "id": "G1",
+    "quando": "2026-12-14T10:00:00+00:00",
+    "estado": "agendada",
+    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
+    "imagens": 1
    }
   ],
   "ultimos_registos": [
-   "2026-12-05 11:23 SALTADA GSa1 (23 min depois da hora)",
    "2026-12-06 19:01 ERRO GD1: curl saiu com 7 (sem rede?)",
    "2026-12-06 19:06 ERRO GD1: curl saiu com 7 (sem rede?)",
    "2026-12-06 19:11 ERRO GD1: curl saiu com 7 (sem rede?)",
    "2026-12-06 19:16 ERRO GD1: curl saiu com 7 (sem rede?)",
-   "2026-12-06 19:21 SALTADA GD1 (21 min depois da hora)"
+   "2026-12-06 19:21 SALTADA GD1 (21 min depois da hora)",
+   "2026-12-07 10:02 ENVIADA G1: id 138716"
   ]
  },
  "timer": {
@@ -681,12 +688,12 @@
  },
  "convites": {
   "lista": 241,
-  "enviados": 153,
+  "enviados": 158,
   "sim": 16,
   "nao": 8,
   "outras_respostas": 6,
   "sem_resposta": 29,
-  "a_aguardar": 94,
+  "a_aguardar": 99,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -714,7 +721,7 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 53,
+    "enviados": 58,
     "sim": 3,
     "responderam": 8
    }
@@ -736,18 +743,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 153,
+     "enviados": 158,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 58,
-     "convite_apos_resposta": 58,
+     "resp_abertura": 59,
+     "convite_apos_resposta": 59,
      "sim": 16,
      "outra": 6,
-     "aguardando": 94,
+     "aguardando": 99,
      "nao": 8,
-     "taxa_resposta": 0.379,
-     "taxa_sim_convidados": 0.195,
-     "taxa_ponta_a_ponta": 0.105
+     "taxa_resposta": 0.373,
+     "taxa_sim_convidados": 0.193,
+     "taxa_ponta_a_ponta": 0.101
     }
    }
   }
