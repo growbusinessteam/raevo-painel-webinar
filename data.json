@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T16:37+00:00",
+ "gerado_em": "2026-12-07T17:37+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -69,7 +69,7 @@
  "funil": [
   {
    "etapa": "Respondeu Formulário",
-   "total": 6
+   "total": 7
   },
   {
    "etapa": "Entrou no Grupo",
@@ -674,15 +674,19 @@
    "2026-12-07 10:02 ENVIADA G1: id 138716"
   ]
  },
- "timer": null,
+ "timer": {
+  "id": "123jpnbgbv9",
+  "nome": "[Raevo] Custos, margem e remuneração do acompanhamento comercial (reunião 07/12)",
+  "desde": "2026-12-07T17:31+00:00"
+ },
  "convites": {
   "lista": 241,
-  "enviados": 175,
-  "sim": 16,
+  "enviados": 180,
+  "sim": 17,
   "nao": 10,
   "outras_respostas": 6,
   "sem_resposta": 29,
-  "a_aguardar": 114,
+  "a_aguardar": 118,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -710,9 +714,9 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 75,
-    "sim": 3,
-    "responderam": 10
+    "enviados": 80,
+    "sim": 4,
+    "responderam": 11
    }
   },
   "funil_por_versao": {
@@ -732,18 +736,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 175,
+     "enviados": 180,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 63,
-     "convite_apos_resposta": 63,
-     "sim": 16,
+     "resp_abertura": 64,
+     "convite_apos_resposta": 64,
+     "sim": 17,
      "outra": 6,
-     "aguardando": 114,
+     "aguardando": 118,
      "nao": 10,
-     "taxa_resposta": 0.36,
-     "taxa_sim_convidados": 0.184,
-     "taxa_ponta_a_ponta": 0.091
+     "taxa_resposta": 0.356,
+     "taxa_sim_convidados": 0.193,
+     "taxa_ponta_a_ponta": 0.094
     }
    }
   }
