@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T22:37+00:00",
+ "gerado_em": "2026-12-07T23:38+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -674,11 +674,7 @@
    "2026-12-07 10:02 ENVIADA G1: id 138716"
   ]
  },
- "timer": {
-  "id": "123jpnbf8jp",
-  "nome": "[Raevo] Comercial: prospecção, ligações, e-mails e follow-ups",
-  "desde": "2026-12-07T22:24+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 182,
