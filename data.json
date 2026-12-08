@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T18:33+00:00",
+ "gerado_em": "2026-12-08T19:35+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -677,12 +677,12 @@
  "timer": null,
  "convites": {
   "lista": 241,
-  "enviados": 198,
+  "enviados": 205,
   "sim": 17,
-  "nao": 11,
+  "nao": 12,
   "outras_respostas": 8,
   "sem_resposta": 29,
-  "a_aguardar": 133,
+  "a_aguardar": 139,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -710,9 +710,9 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 98,
+    "enviados": 105,
     "sim": 4,
-    "responderam": 14
+    "responderam": 15
    }
   },
   "funil_por_versao": {
@@ -725,25 +725,25 @@
    },
    "versoes": {
     "v1-textao": {
-     "enviados": 7,
-     "aguardando": 7,
+     "enviados": 8,
+     "aguardando": 8,
      "taxa_resposta": 0.0,
      "taxa_sim_convidados": null,
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 198,
+     "enviados": 205,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 73,
-     "convite_apos_resposta": 73,
+     "resp_abertura": 77,
+     "convite_apos_resposta": 77,
      "sim": 17,
      "outra": 8,
-     "aguardando": 133,
-     "nao": 11,
-     "taxa_resposta": 0.369,
-     "taxa_sim_convidados": 0.175,
-     "taxa_ponta_a_ponta": 0.086
+     "aguardando": 139,
+     "nao": 12,
+     "taxa_resposta": 0.376,
+     "taxa_sim_convidados": 0.168,
+     "taxa_ponta_a_ponta": 0.083
     }
    }
   }
