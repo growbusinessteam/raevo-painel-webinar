@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T17:33+00:00",
+ "gerado_em": "2026-12-08T18:33+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -399,15 +399,15 @@
    "nome": "RAEVO | [Raevo] [Leads] [20.10.26] Webinar  ",
    "url": "https://app.clickup.com/t/123jpnbd91n",
    "estado": "em curso",
-   "status": "otimização",
-   "cor": "#0091ff",
+   "status": "em veiculação",
+   "cor": "#38b000",
    "responsaveis": [
     "Henrique Mocellin Barbosa"
    ],
-   "prazo": "2026-12-08",
+   "prazo": "2026-12-15",
    "lista": "Gestão de Campanhas",
    "pai": null,
-   "atualizado": "2026-12-08T07:00:24.220000+00:00"
+   "atualizado": "2026-12-08T17:44:40.540000+00:00"
   },
   {
    "id": "123jpnbf105",
@@ -677,12 +677,12 @@
  "timer": null,
  "convites": {
   "lista": 241,
-  "enviados": 188,
+  "enviados": 198,
   "sim": 17,
-  "nao": 10,
+  "nao": 11,
   "outras_respostas": 8,
   "sem_resposta": 29,
-  "a_aguardar": 124,
+  "a_aguardar": 133,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -710,9 +710,9 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 88,
+    "enviados": 98,
     "sim": 4,
-    "responderam": 13
+    "responderam": 14
    }
   },
   "funil_por_versao": {
@@ -732,18 +732,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 188,
+     "enviados": 198,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 70,
-     "convite_apos_resposta": 70,
+     "resp_abertura": 73,
+     "convite_apos_resposta": 73,
      "sim": 17,
      "outra": 8,
-     "aguardando": 124,
-     "nao": 10,
-     "taxa_resposta": 0.372,
-     "taxa_sim_convidados": 0.181,
-     "taxa_ponta_a_ponta": 0.09
+     "aguardando": 133,
+     "nao": 11,
+     "taxa_resposta": 0.369,
+     "taxa_sim_convidados": 0.175,
+     "taxa_ponta_a_ponta": 0.086
     }
    }
   }
