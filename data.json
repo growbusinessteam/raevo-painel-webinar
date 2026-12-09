@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T14:39+00:00",
+ "gerado_em": "2026-12-09T15:40+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -681,11 +681,7 @@
    "2026-12-09 09:00 ENVIADA G2: id 141192"
   ]
  },
- "timer": {
-  "id": "123jpnbff3d",
-  "nome": "[Raevo] Dr. Frederico – advogado Santo Tirso (indicação Mário)",
-  "desde": "2026-12-09T14:29+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 229,
@@ -746,14 +742,14 @@
      "enviados": 229,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 81,
-     "convite_apos_resposta": 81,
+     "resp_abertura": 82,
+     "convite_apos_resposta": 82,
      "sim": 18,
      "outra": 8,
      "aguardando": 161,
      "nao": 13,
-     "taxa_resposta": 0.354,
-     "taxa_sim_convidados": 0.171,
+     "taxa_resposta": 0.358,
+     "taxa_sim_convidados": 0.17,
      "taxa_ponta_a_ponta": 0.079
     }
    }
