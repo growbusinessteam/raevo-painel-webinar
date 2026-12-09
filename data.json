@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T09:47+00:00",
+ "gerado_em": "2026-12-09T10:48+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -684,16 +684,16 @@
  "timer": {
   "id": "123jpnbg7un",
   "nome": "[Raevo] [Alysson] 100 dias de conteúdo (04/12 a 13/03): registo diário",
-  "desde": "2026-12-09T09:19+00:00"
+  "desde": "2026-12-09T10:35+00:00"
  },
  "convites": {
   "lista": 241,
-  "enviados": 205,
+  "enviados": 212,
   "sim": 18,
   "nao": 13,
   "outras_respostas": 8,
   "sem_resposta": 29,
-  "a_aguardar": 137,
+  "a_aguardar": 144,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -721,7 +721,7 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 105,
+    "enviados": 112,
     "sim": 5,
     "responderam": 17
    }
@@ -743,18 +743,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 205,
+     "enviados": 212,
      "convite_no_dia": 24,
      "sem_resposta": 29,
-     "resp_abertura": 77,
-     "convite_apos_resposta": 77,
+     "resp_abertura": 78,
+     "convite_apos_resposta": 78,
      "sim": 18,
      "outra": 8,
-     "aguardando": 137,
+     "aguardando": 144,
      "nao": 13,
-     "taxa_resposta": 0.376,
-     "taxa_sim_convidados": 0.178,
-     "taxa_ponta_a_ponta": 0.088
+     "taxa_resposta": 0.368,
+     "taxa_sim_convidados": 0.176,
+     "taxa_ponta_a_ponta": 0.085
     }
    }
   }
