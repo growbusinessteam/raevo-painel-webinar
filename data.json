@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T11:48+00:00",
+ "gerado_em": "2026-12-09T14:39+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -682,18 +682,18 @@
   ]
  },
  "timer": {
-  "id": "123jpnbf8jp",
-  "nome": "[Raevo] Comercial: prospecção, ligações, e-mails e follow-ups",
-  "desde": "2026-12-09T10:49+00:00"
+  "id": "123jpnbff3d",
+  "nome": "[Raevo] Dr. Frederico – advogado Santo Tirso (indicação Mário)",
+  "desde": "2026-12-09T14:29+00:00"
  },
  "convites": {
   "lista": 241,
-  "enviados": 222,
+  "enviados": 229,
   "sim": 18,
   "nao": 13,
   "outras_respostas": 8,
   "sem_resposta": 29,
-  "a_aguardar": 154,
+  "a_aguardar": 161,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -721,7 +721,7 @@
    },
    "ebook-profissional": {
     "total": 130,
-    "enviados": 122,
+    "enviados": 129,
     "sim": 5,
     "responderam": 17
    }
@@ -743,18 +743,18 @@
      "taxa_ponta_a_ponta": 0.0
     },
     "v2-abertura": {
-     "enviados": 222,
+     "enviados": 229,
      "convite_no_dia": 24,
      "sem_resposta": 29,
      "resp_abertura": 81,
      "convite_apos_resposta": 81,
      "sim": 18,
      "outra": 8,
-     "aguardando": 154,
+     "aguardando": 161,
      "nao": 13,
-     "taxa_resposta": 0.365,
+     "taxa_resposta": 0.354,
      "taxa_sim_convidados": 0.171,
-     "taxa_ponta_a_ponta": 0.081
+     "taxa_ponta_a_ponta": 0.079
     }
    }
   }
