@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T10:51+00:00",
+ "gerado_em": "2026-12-10T13:06+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -583,21 +583,21 @@
    {
     "id": "G7",
     "quando": "2026-12-10T12:00:00+00:00",
-    "estado": "agendada",
+    "estado": "saltada",
     "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
     "imagens": 0
    },
    {
     "id": "G8",
     "quando": "2026-12-10T12:40:00+00:00",
-    "estado": "agendada",
+    "estado": "saltada",
     "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
     "imagens": 0
    },
    {
     "id": "G10",
     "quando": "2026-12-10T13:05:00+00:00",
-    "estado": "agendada",
+    "estado": "enviada",
     "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
@@ -670,15 +670,36 @@
     "estado": "agendada",
     "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
     "imagens": 1
+   },
+   {
+    "id": "G7",
+    "quando": "2026-12-17T12:00:00+00:00",
+    "estado": "agendada",
+    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
+    "imagens": 0
+   },
+   {
+    "id": "G8",
+    "quando": "2026-12-17T12:40:00+00:00",
+    "estado": "agendada",
+    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
+    "imagens": 0
+   },
+   {
+    "id": "G10",
+    "quando": "2026-12-17T13:05:00+00:00",
+    "estado": "agendada",
+    "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-06 19:21 SALTADA GD1 (21 min depois da hora)",
-   "2026-12-07 10:02 ENVIADA G1: id 138716",
-   "2026-12-08 14:54 SALTADA GT1 (174 min depois da hora)",
    "2026-12-09 09:00 ENVIADA G2: id 141192",
    "2026-12-09 21:02 ENVIADA G4: id 147530",
-   "2026-12-10 09:37 ENVIADA G5: id 147890"
+   "2026-12-10 09:37 ENVIADA G5: id 147890",
+   "2026-12-10 13:00 SALTADA G7 (61 min depois da hora)",
+   "2026-12-10 13:00 SALTADA G8 (21 min depois da hora)",
+   "2026-12-10 13:05 ENVIADA G10: id 148388"
   ]
  },
  "timer": null,
@@ -740,7 +761,7 @@
     },
     "v2-abertura": {
      "enviados": 229,
-     "convite_no_dia": 29,
+     "convite_no_dia": 34,
      "sem_resposta": 29,
      "resp_abertura": 82,
      "convite_apos_resposta": 82,
@@ -749,7 +770,7 @@
      "aguardando": 160,
      "nao": 14,
      "taxa_resposta": 0.358,
-     "taxa_sim_convidados": 0.162,
+     "taxa_sim_convidados": 0.155,
      "taxa_ponta_a_ponta": 0.079
     }
    }
