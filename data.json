@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T14:06+00:00",
+ "gerado_em": "2026-12-10T16:10+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -69,11 +69,11 @@
  "funil": [
   {
    "etapa": "Respondeu Formulário",
-   "total": 8
+   "total": 7
   },
   {
    "etapa": "Entrou no Grupo",
-   "total": 32
+   "total": 34
   },
   {
    "etapa": "Compareceu Webinar",
@@ -611,7 +611,7 @@
    {
     "id": "GP1",
     "quando": "2026-12-10T16:00:00+00:00",
-    "estado": "agendada",
+    "estado": "enviada",
     "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
     "imagens": 0
    },
@@ -698,18 +698,29 @@
     "estado": "agendada",
     "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
+   },
+   {
+    "id": "GP1",
+    "quando": "2026-12-17T16:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-09 21:02 ENVIADA G4: id 147530",
    "2026-12-10 09:37 ENVIADA G5: id 147890",
    "2026-12-10 13:00 SALTADA G7 (61 min depois da hora)",
    "2026-12-10 13:00 SALTADA G8 (21 min depois da hora)",
    "2026-12-10 13:05 ENVIADA G10: id 148388",
-   "2026-12-10 13:15 ENVIADA G11: id 148396"
+   "2026-12-10 13:15 ENVIADA G11: id 148396",
+   "2026-12-10 16:02 ENVIADA GP1: id 148788"
   ]
  },
- "timer": null,
+ "timer": {
+  "id": "123jpnbg7un",
+  "nome": "[Raevo] [Alysson] 100 dias de conteúdo (04/12 a 13/03): registo diário",
+  "desde": "2026-12-10T15:26+00:00"
+ },
  "convites": {
   "lista": 241,
   "enviados": 229,
