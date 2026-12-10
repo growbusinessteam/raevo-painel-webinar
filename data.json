@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T09:42+00:00",
+ "gerado_em": "2026-12-10T10:51+00:00",
  "aula": {
   "proxima": "2026-12-10T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -553,13 +553,6 @@
   "pausado": false,
   "mensagens": [
    {
-    "id": "G1",
-    "quando": "2026-12-07T10:00:00+00:00",
-    "estado": "enviada",
-    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
-    "imagens": 1
-   },
-   {
     "id": "GT1",
     "quando": "2026-12-08T12:00:00+00:00",
     "estado": "saltada",
@@ -747,7 +740,7 @@
     },
     "v2-abertura": {
      "enviados": 229,
-     "convite_no_dia": 25,
+     "convite_no_dia": 29,
      "sem_resposta": 29,
      "resp_abertura": 82,
      "convite_apos_resposta": 82,
@@ -756,7 +749,7 @@
      "aguardando": 160,
      "nao": 14,
      "taxa_resposta": 0.358,
-     "taxa_sim_convidados": 0.168,
+     "taxa_sim_convidados": 0.162,
      "taxa_ponta_a_ponta": 0.079
     }
    }
