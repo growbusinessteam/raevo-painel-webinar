@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T13:10+00:00",
+ "gerado_em": "2026-12-11T14:12+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -716,11 +716,7 @@
    "2026-12-11 12:18 ENVIADA GS1: id 149851"
   ]
  },
- "timer": {
-  "id": "123jpnbg97g",
-  "nome": "[Dra. Carla Barata] Mostrar o valor que geramos e o que falta (comercial)",
-  "desde": "2026-12-11T12:59+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 229,
