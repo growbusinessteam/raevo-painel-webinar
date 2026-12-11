@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T06:10+00:00",
+ "gerado_em": "2026-12-11T12:10+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -74,13 +74,6 @@
  "aquecimento": {
   "pausado": false,
   "mensagens": [
-   {
-    "id": "GT1",
-    "quando": "2026-12-08T12:00:00+00:00",
-    "estado": "saltada",
-    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
-    "imagens": 0
-   },
    {
     "id": "G2",
     "quando": "2026-12-09T09:00:00+00:00",
@@ -227,15 +220,22 @@
     "estado": "agendada",
     "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
     "imagens": 0
+   },
+   {
+    "id": "GS1",
+    "quando": "2026-12-18T12:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Para quem entrou esta semana 👇\n\n📄 Guia com mensagens prontas para a secretária: primeiro contacto, preço, quem não responde e lembretes.\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nPróxima aula: quinta, 13h 🇵🇹 / 10h 🇧🇷.",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
-   "2026-12-10 09:37 ENVIADA G5: id 147890",
-   "2026-12-10 13:00 SALTADA G7 (61 min depois da hora)",
    "2026-12-10 13:00 SALTADA G8 (21 min depois da hora)",
    "2026-12-10 13:05 ENVIADA G10: id 148388",
    "2026-12-10 13:15 ENVIADA G11: id 148396",
-   "2026-12-10 16:02 ENVIADA GP1: id 148788"
+   "2026-12-10 16:02 ENVIADA GP1: id 148788",
+   "2026-12-11 12:03 ERRO GS1: curl saiu com 7 (sem rede?)",
+   "2026-12-11 12:08 ERRO GS1: curl saiu com 7 (sem rede?)"
   ]
  },
  "timer": null,
