@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T23:10+00:00",
+ "gerado_em": "2026-12-11T00:10+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -245,8 +245,8 @@
   "sim": 18,
   "nao": 14,
   "outras_respostas": 8,
-  "sem_resposta": 29,
-  "a_aguardar": 160,
+  "sem_resposta": 43,
+  "a_aguardar": 146,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -298,12 +298,12 @@
     "v2-abertura": {
      "enviados": 229,
      "convite_no_dia": 34,
-     "sem_resposta": 29,
+     "sem_resposta": 43,
      "resp_abertura": 82,
      "convite_apos_resposta": 82,
      "sim": 18,
      "outra": 8,
-     "aguardando": 160,
+     "aguardando": 146,
      "nao": 14,
      "taxa_resposta": 0.358,
      "taxa_sim_convidados": 0.155,
