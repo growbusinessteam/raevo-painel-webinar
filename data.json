@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T15:15+00:00",
+ "gerado_em": "2026-12-14T18:34+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -163,7 +163,7 @@
    "prazo": "2026-11-24",
    "lista": "Planejamento & Cronograma",
    "pai": null,
-   "atualizado": "2026-12-04T11:03:26.099000+00:00"
+   "atualizado": "2026-12-14T18:26:53.889000+00:00"
   },
   {
    "id": "123jpnbeett",
@@ -254,6 +254,21 @@
    "lista": "Planejamento & Cronograma",
    "pai": "[Raevo] Benchmark Hunter Growth e melhorias do webinar — Atendimento Organizado",
    "atualizado": "2026-11-23T09:04:19.690000+00:00"
+  },
+  {
+   "id": "123jpnbgrkd",
+   "nome": "[Raevo] Micro cases com dados reais para o webinar de quinta (Guilhermina, Espaço Otorrino, Mariana e outros)",
+   "url": "https://app.clickup.com/t/123jpnbgrkd",
+   "estado": "em curso",
+   "status": "ativo",
+   "cor": "#30a46c",
+   "responsaveis": [
+    "Pedro Raphael"
+   ],
+   "prazo": "2026-12-16",
+   "lista": "Planejamento & Cronograma",
+   "pai": "[Raevo] Benchmark Hunter Growth e melhorias do webinar — Atendimento Organizado",
+   "atualizado": "2026-12-14T18:10:51.324000+00:00"
   },
   {
    "id": "123jpnbcxnd",
@@ -674,7 +689,11 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": null,
+ "timer": {
+  "id": "123jpnbcxng",
+  "nome": "[Raevo] Estratégia de conteúdos - orgânicos e pagos — Atendimento Organizado",
+  "desde": "2026-12-14T18:26+00:00"
+ },
  "convites": {
   "lista": 241,
   "enviados": 229,
