@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T12:43+00:00",
+ "gerado_em": "2026-12-14T15:15+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -674,11 +674,7 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": {
-  "id": "123jpnbg7un",
-  "nome": "[Raevo] [Alysson] 100 dias de conteúdo (04/12 a 13/03): registo diário",
-  "desde": "2026-12-14T12:39+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 229,
