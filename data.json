@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T07:33+00:00",
+ "gerado_em": "2026-12-15T12:10+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -569,13 +569,6 @@
   "pausado": true,
   "mensagens": [
    {
-    "id": "GSa1",
-    "quando": "2026-12-12T11:00:00+00:00",
-    "estado": "saltada",
-    "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
-    "imagens": 0
-   },
-   {
     "id": "GD1",
     "quando": "2026-12-13T19:00:00+00:00",
     "estado": "não saiu",
@@ -679,6 +672,13 @@
     "estado": "agendada",
     "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
     "imagens": 1
+   },
+   {
+    "id": "GT1",
+    "quando": "2026-12-22T12:00:00+00:00",
+    "estado": "agendada",
+    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
@@ -690,7 +690,11 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": null,
+ "timer": {
+  "id": "123jpnbf8jp",
+  "nome": "[Raevo] Comercial: prospecção, ligações, e-mails e follow-ups",
+  "desde": "2026-12-15T12:08+00:00"
+ },
  "convites": {
   "lista": 241,
   "enviados": 229,
