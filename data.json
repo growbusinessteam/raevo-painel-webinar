@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T02:44+00:00",
+ "gerado_em": "2026-12-15T07:33+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -415,15 +415,15 @@
    "nome": "RAEVO | [Raevo] [Leads] [20.10.26] Webinar  ",
    "url": "https://app.clickup.com/t/123jpnbd91n",
    "estado": "em curso",
-   "status": "em veiculação",
-   "cor": "#38b000",
+   "status": "otimização",
+   "cor": "#0091ff",
    "responsaveis": [
     "Henrique Mocellin Barbosa"
    ],
-   "prazo": "2026-12-15",
+   "prazo": "2026-12-22",
    "lista": "Gestão de Campanhas",
    "pai": null,
-   "atualizado": "2026-12-08T17:44:40.540000+00:00"
+   "atualizado": "2026-12-15T07:00:19.537000+00:00"
   },
   {
    "id": "123jpnbf105",
