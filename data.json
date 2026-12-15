@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T12:10+00:00",
+ "gerado_em": "2026-12-15T13:10+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -585,7 +585,7 @@
    {
     "id": "GT1",
     "quando": "2026-12-15T12:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
     "imagens": 0
    },
