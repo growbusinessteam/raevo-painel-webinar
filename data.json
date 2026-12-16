@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T14:10+00:00",
+ "gerado_em": "2026-12-16T11:51+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -415,15 +415,15 @@
    "nome": "RAEVO | [Raevo] [Leads] [20.10.26] Webinar  ",
    "url": "https://app.clickup.com/t/123jpnbd91n",
    "estado": "em curso",
-   "status": "otimização",
-   "cor": "#0091ff",
+   "status": "em veiculação",
+   "cor": "#38b000",
    "responsaveis": [
     "Henrique Mocellin Barbosa"
    ],
    "prazo": "2026-12-22",
    "lista": "Gestão de Campanhas",
    "pai": null,
-   "atualizado": "2026-12-15T07:00:19.537000+00:00"
+   "atualizado": "2026-12-15T19:17:19.406000+00:00"
   },
   {
    "id": "123jpnbf105",
@@ -592,7 +592,7 @@
    {
     "id": "G2",
     "quando": "2026-12-16T09:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
     "imagens": 0
    },
@@ -678,6 +678,13 @@
     "quando": "2026-12-22T12:00:00+00:00",
     "estado": "agendada",
     "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
+    "imagens": 0
+   },
+   {
+    "id": "G2",
+    "quando": "2026-12-23T09:00:00+00:00",
+    "estado": "agendada",
+    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
     "imagens": 0
    }
   ],
