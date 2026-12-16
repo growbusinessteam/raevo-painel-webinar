@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T14:08+00:00",
+ "gerado_em": "2026-12-16T16:09+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -73,7 +73,7 @@
   },
   {
    "etapa": "Entrou no Grupo",
-   "total": 28
+   "total": 29
   },
   {
    "etapa": "Compareceu Webinar",
@@ -697,11 +697,7 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": {
-  "id": "123jpnbgx8f",
-  "nome": "[Raevo] Anúncio aula quinta 17/12 — \"Quanto custa a consulta?\" (preço sem contexto) | Anúncio",
-  "desde": "2026-12-16T13:37+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 229,
