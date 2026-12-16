@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T20:11+00:00",
+ "gerado_em": "2026-12-16T21:11+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -69,7 +69,7 @@
  "funil": [
   {
    "etapa": "Respondeu Formulário",
-   "total": 7
+   "total": 8
   },
   {
    "etapa": "Entrou no Grupo",
@@ -679,6 +679,13 @@
     "estado": "agendada",
     "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
     "imagens": 0
+   },
+   {
+    "id": "G4",
+    "quando": "2026-12-23T21:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
@@ -694,11 +701,11 @@
  "convites": {
   "lista": 241,
   "enviados": 229,
-  "sim": 18,
+  "sim": 19,
   "nao": 14,
   "outras_respostas": 12,
   "sem_resposta": 43,
-  "a_aguardar": 142,
+  "a_aguardar": 141,
   "grupos": {
    "reativacao": {
     "total": 4,
@@ -727,8 +734,8 @@
    "ebook-profissional": {
     "total": 130,
     "enviados": 129,
-    "sim": 5,
-    "responderam": 21
+    "sim": 6,
+    "responderam": 22
    }
   },
   "funil_por_versao": {
@@ -753,13 +760,13 @@
      "sem_resposta": 43,
      "resp_abertura": 82,
      "convite_apos_resposta": 82,
-     "sim": 18,
+     "sim": 19,
      "outra": 12,
-     "aguardando": 142,
+     "aguardando": 141,
      "nao": 14,
      "taxa_resposta": 0.358,
-     "taxa_sim_convidados": 0.155,
-     "taxa_ponta_a_ponta": 0.079
+     "taxa_sim_convidados": 0.164,
+     "taxa_ponta_a_ponta": 0.083
     }
    }
   }
