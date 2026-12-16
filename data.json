@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T16:09+00:00",
+ "gerado_em": "2026-12-16T17:10+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -697,7 +697,11 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": null,
+ "timer": {
+  "id": "123jpnbgy0v",
+  "nome": "[Raevo] [Raevo] Cobrar os atrasados de dezembro e conferir INSS e recibo da Régua",
+  "desde": "2026-12-16T16:40+00:00"
+ },
  "convites": {
   "lista": 241,
   "enviados": 229,
