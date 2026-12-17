@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T09:14+00:00",
+ "gerado_em": "2026-12-17T10:15+00:00",
  "aula": {
   "proxima": "2026-12-17T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -569,13 +569,6 @@
   "pausado": true,
   "mensagens": [
    {
-    "id": "G1",
-    "quando": "2026-12-14T10:00:00+00:00",
-    "estado": "saltada",
-    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
-    "imagens": 1
-   },
-   {
     "id": "GT1",
     "quando": "2026-12-15T12:00:00+00:00",
     "estado": "não saiu",
@@ -599,7 +592,7 @@
    {
     "id": "G5",
     "quando": "2026-12-17T09:30:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
     "imagens": 1
    },
@@ -686,6 +679,13 @@
     "estado": "agendada",
     "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
+   },
+   {
+    "id": "G5",
+    "quando": "2026-12-24T09:30:00+00:00",
+    "estado": "agendada",
+    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
+    "imagens": 1
    }
   ],
   "ultimos_registos": [
