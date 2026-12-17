@@ -1,7 +1,7 @@
 {
- "gerado_em": "2026-12-17T13:16+00:00",
+ "gerado_em": "2026-12-17T14:16+00:00",
  "aula": {
-  "proxima": "2026-12-17T13:00:00+00:00",
+  "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
  },
  "links": [
@@ -148,7 +148,7 @@
    "prazo": "2026-11-27",
    "lista": "Planejamento & Cronograma",
    "pai": "[Raevo] Campanha de captação de clientes para o CRM — 3 meses — Atendimento Organizado",
-   "atualizado": "2026-11-26T14:14:13.726000+00:00"
+   "atualizado": "2026-12-17T14:03:57.823000+00:00"
   },
   {
    "id": "123jpnbcxng",
@@ -613,14 +613,14 @@
    {
     "id": "G10",
     "quando": "2026-12-17T13:05:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
    {
     "id": "G11",
     "quando": "2026-12-17T13:15:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
