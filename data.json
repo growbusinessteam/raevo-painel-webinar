@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T14:27+00:00",
+ "gerado_em": "2026-12-18T17:47+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -732,7 +732,11 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": null,
+ "timer": {
+  "id": "123jpnbgrkf",
+  "nome": "[DS Fitness] Reunião com o Diogo: sex 18/12 às 17h PT (14h BR)",
+  "desde": "2026-12-18T16:54+00:00"
+ },
  "convites": {
   "lista": 241,
   "enviados": 229,
