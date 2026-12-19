@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T15:04+00:00",
+ "gerado_em": "2026-12-19T16:04+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -69,11 +69,11 @@
  "funil": [
   {
    "etapa": "Respondeu Formulário",
-   "total": 8
+   "total": 7
   },
   {
    "etapa": "Entrou no Grupo",
-   "total": 30
+   "total": 31
   },
   {
    "etapa": "Compareceu Webinar",
@@ -732,11 +732,7 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": {
-  "id": "123jpnbh008",
-  "nome": "[Alysson] [Alysson] Reel: \"o retorno que passa de 30 para 50 dias\" (ideia do barbeiro, em clínica) | Reels",
-  "desde": "2026-12-19T14:42+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 229,
