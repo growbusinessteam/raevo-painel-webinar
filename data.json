@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T11:03+00:00",
+ "gerado_em": "2026-12-19T12:03+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -627,7 +627,7 @@
    {
     "id": "GSa1",
     "quando": "2026-12-19T11:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
     "imagens": 0
    },
