@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T16:04+00:00",
+ "gerado_em": "2026-12-19T21:35+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -568,13 +568,6 @@
  "aquecimento": {
   "pausado": true,
   "mensagens": [
-   {
-    "id": "G4",
-    "quando": "2026-12-16T21:00:00+00:00",
-    "estado": "não saiu",
-    "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
-    "imagens": 0
-   },
    {
     "id": "G5",
     "quando": "2026-12-17T09:30:00+00:00",
