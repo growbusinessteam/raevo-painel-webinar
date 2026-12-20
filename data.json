@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T04:11+00:00",
+ "gerado_em": "2026-12-20T10:28+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -568,13 +568,6 @@
  "aquecimento": {
   "pausado": true,
   "mensagens": [
-   {
-    "id": "G5",
-    "quando": "2026-12-17T09:30:00+00:00",
-    "estado": "não saiu",
-    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
-    "imagens": 1
-   },
    {
     "id": "G7",
     "quando": "2026-12-17T12:00:00+00:00",
