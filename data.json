@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T13:29+00:00",
+ "gerado_em": "2026-12-20T23:19+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -349,21 +349,6 @@
    "atualizado": "2026-11-23T09:26:33.858000+00:00"
   },
   {
-   "id": "123jpnbcxnb",
-   "nome": "[Raevo] Planejar a sequência de aquecimento do WhatsApp — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnb",
-   "estado": "feito",
-   "status": "complete",
-   "cor": "#008844",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-10-16",
-   "lista": "Scripts & Playbooks",
-   "pai": null,
-   "atualizado": "2026-11-23T11:46:46.852000+00:00"
-  },
-  {
    "id": "123jpnbe833",
    "nome": "[Raevo] SDR Webinar",
    "url": "https://app.clickup.com/t/123jpnbe833",
@@ -569,13 +554,6 @@
   "pausado": true,
   "mensagens": [
    {
-    "id": "GP1",
-    "quando": "2026-12-17T16:00:00+00:00",
-    "estado": "não saiu",
-    "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
-    "imagens": 0
-   },
-   {
     "id": "GS1",
     "quando": "2026-12-18T12:00:00+00:00",
     "estado": "não saiu",
@@ -592,7 +570,7 @@
    {
     "id": "GD1",
     "quando": "2026-12-20T19:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
     "imagens": 0
    },
@@ -678,6 +656,13 @@
     "quando": "2026-12-26T11:00:00+00:00",
     "estado": "agendada",
     "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
+    "imagens": 0
+   },
+   {
+    "id": "GD1",
+    "quando": "2026-12-27T19:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
     "imagens": 0
    }
   ],
