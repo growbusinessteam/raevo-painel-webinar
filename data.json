@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T11:28+00:00",
+ "gerado_em": "2026-12-20T12:28+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -65,10 +65,45 @@
    "caminho": "docs/mensagens-grupo-privado.md"
   }
  ],
- "erros": [
-  "funil: HTTP Error 404: Not Found"
+ "erros": [],
+ "funil": [
+  {
+   "etapa": "Respondeu Formulário",
+   "total": 7
+  },
+  {
+   "etapa": "Entrou no Grupo",
+   "total": 31
+  },
+  {
+   "etapa": "Compareceu Webinar",
+   "total": 2
+  },
+  {
+   "etapa": "Diagnóstico agendado",
+   "total": 1
+  },
+  {
+   "etapa": "Diagnóstico realizado",
+   "total": 0
+  },
+  {
+   "etapa": "Recebeu Oferta",
+   "total": 0
+  },
+  {
+   "etapa": "Contrato e Pagamento",
+   "total": 0
+  },
+  {
+   "etapa": "Ganha",
+   "total": 0
+  },
+  {
+   "etapa": "Perdida",
+   "total": 7
+  }
  ],
- "funil": null,
  "tarefas": [
   {
    "id": "123jpnbcxnv",
@@ -533,13 +568,6 @@
  "aquecimento": {
   "pausado": true,
   "mensagens": [
-   {
-    "id": "G7",
-    "quando": "2026-12-17T12:00:00+00:00",
-    "estado": "não saiu",
-    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
-    "imagens": 0
-   },
    {
     "id": "G8",
     "quando": "2026-12-17T12:40:00+00:00",
