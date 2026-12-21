@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T03:52+00:00",
+ "gerado_em": "2026-12-21T12:10+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -569,13 +569,6 @@
   "pausado": true,
   "mensagens": [
    {
-    "id": "GS1",
-    "quando": "2026-12-18T12:00:00+00:00",
-    "estado": "não saiu",
-    "texto": "Para quem entrou esta semana 👇\n\n📄 Guia com mensagens prontas para a secretária: primeiro contacto, preço, quem não responde e lembretes.\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nPróxima aula: quinta, 13h 🇵🇹 / 10h 🇧🇷.",
-    "imagens": 0
-   },
-   {
     "id": "GSa1",
     "quando": "2026-12-19T11:00:00+00:00",
     "estado": "não saiu",
@@ -592,7 +585,7 @@
    {
     "id": "G1",
     "quando": "2026-12-21T10:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
     "imagens": 1
    },
@@ -679,6 +672,13 @@
     "estado": "agendada",
     "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
     "imagens": 0
+   },
+   {
+    "id": "G1",
+    "quando": "2026-12-28T10:00:00+00:00",
+    "estado": "agendada",
+    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
+    "imagens": 1
    }
   ],
   "ultimos_registos": [
