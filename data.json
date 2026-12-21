@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T23:19+00:00",
+ "gerado_em": "2026-12-21T03:52+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -347,6 +347,21 @@
    "lista": "WhatsApp: Números & Infraestrutura",
    "pai": null,
    "atualizado": "2026-11-23T09:26:33.858000+00:00"
+  },
+  {
+   "id": "123jpnbcxnb",
+   "nome": "[Raevo] Planejar a sequência de aquecimento do WhatsApp — Atendimento Organizado",
+   "url": "https://app.clickup.com/t/123jpnbcxnb",
+   "estado": "feito",
+   "status": "complete",
+   "cor": "#008844",
+   "responsaveis": [
+    "Alysson Oliveira"
+   ],
+   "prazo": "2026-10-16",
+   "lista": "Scripts & Playbooks",
+   "pai": null,
+   "atualizado": "2026-11-23T11:46:46.852000+00:00"
   },
   {
    "id": "123jpnbe833",
