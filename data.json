@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T15:02+00:00",
+ "gerado_em": "2026-12-22T16:07+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -66,42 +66,11 @@
   }
  ],
  "erros": [
-  "funil: <urlopen error _ssl.c:1112: The handshake operation timed out>",
+  "funil: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "timer: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
  ],
  "funil": null,
- "tarefas": [
-  {
-   "id": "123jpnbcxmz",
-   "nome": "[Raevo] Campanha de captação de clientes para o CRM — 3 meses — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxmz",
-   "estado": "em curso",
-   "status": "planejamento",
-   "cor": "#6647f0",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2027-01-19",
-   "lista": "Planejamento & Cronograma",
-   "pai": null,
-   "atualizado": "2026-11-24T11:13:00.877000+00:00"
-  },
-  {
-   "id": "123jpnbfj8w",
-   "nome": "[Raevo] Acompanhar convites da rede para a aula (e-book, anúncios, reativação)",
-   "url": "https://app.clickup.com/t/123jpnbfj8w",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-27",
-   "lista": "Planejamento & Cronograma",
-   "pai": "[Raevo] Campanha de captação de clientes para o CRM — 3 meses — Atendimento Organizado",
-   "atualizado": "2026-12-17T14:27:15.250000+00:00"
-  }
- ],
+ "tarefas": [],
  "aquecimento": {
   "pausado": true,
   "mensagens": [
