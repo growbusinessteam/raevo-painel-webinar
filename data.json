@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T05:34+00:00",
+ "gerado_em": "2026-12-23T09:56+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -592,7 +592,7 @@
    {
     "id": "G2",
     "quando": "2026-12-23T09:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
     "imagens": 0
    },
@@ -678,6 +678,13 @@
     "quando": "2026-12-29T12:00:00+00:00",
     "estado": "agendada",
     "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
+    "imagens": 0
+   },
+   {
+    "id": "G2",
+    "quando": "2026-12-30T09:00:00+00:00",
+    "estado": "agendada",
+    "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
     "imagens": 0
    }
   ],
