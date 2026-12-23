@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T19:55+00:00",
+ "gerado_em": "2026-12-23T22:52+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -592,7 +592,7 @@
    {
     "id": "G4",
     "quando": "2026-12-23T21:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
    },
@@ -678,6 +678,13 @@
     "quando": "2026-12-30T09:00:00+00:00",
     "estado": "agendada",
     "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
+    "imagens": 0
+   },
+   {
+    "id": "G4",
+    "quando": "2026-12-30T21:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
    }
   ],
