@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T12:27+00:00",
+ "gerado_em": "2026-12-23T13:27+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -697,11 +697,7 @@
    "2026-12-14 12:33 SALTADA G1 (154 min depois da hora)"
   ]
  },
- "timer": {
-  "id": "123jpnbfwrj",
-  "nome": "[Raevo] Parar o timer do ClickUp sozinho quando o Alysson fica sem ação",
-  "desde": "2026-12-23T12:24+00:00"
- },
+ "timer": null,
  "convites": {
   "lista": 241,
   "enviados": 229,
