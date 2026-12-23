@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T13:27+00:00",
+ "gerado_em": "2026-12-23T19:55+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -568,13 +568,6 @@
  "aquecimento": {
   "pausado": true,
   "mensagens": [
-   {
-    "id": "GD1",
-    "quando": "2026-12-20T19:00:00+00:00",
-    "estado": "não saiu",
-    "texto": "Onde é que a vossa clínica perde mais contactos?\n\n1️⃣ A resposta demora\n2️⃣ A conversa fica sem dono\n3️⃣ O \"vou pensar\" fica sem retorno\n\nNa quinta, às 13h 🇵🇹 / 10h 🇧🇷, mostro o que fazer em cada caso.",
-    "imagens": 0
-   },
    {
     "id": "G1",
     "quando": "2026-12-21T10:00:00+00:00",
