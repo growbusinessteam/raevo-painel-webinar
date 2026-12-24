@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T14:57+00:00",
+ "gerado_em": "2026-12-24T16:57+00:00",
  "aula": {
   "proxima": "2026-12-31T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -533,23 +533,6 @@
    "atualizado": "2026-11-24T08:58:25.891000+00:00"
   },
   {
-   "id": "123jpnbcxnq",
-   "nome": "[Raevo] Registrar aprendizados e definir as próximas ações — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnq",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Thiago Viana",
-    "Henrique Mocellin Barbosa",
-    "Alysson Oliveira"
-   ],
-   "prazo": "2027-01-19",
-   "lista": "Relatórios",
-   "pai": null,
-   "atualizado": "2026-10-19T22:33:06.426000+01:00"
-  },
-  {
    "id": "123jpnbffbj",
    "nome": "[Raevo] Subir e otimizar os anúncios R1 e R2 do webinar (teste de ganchos) + medir o funil",
    "url": "https://app.clickup.com/t/123jpnbffbj",
@@ -627,7 +610,7 @@
    {
     "id": "GP1",
     "quando": "2026-12-24T16:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
     "imagens": 0
    },
@@ -713,6 +696,13 @@
     "quando": "2026-12-31T13:15:00+00:00",
     "estado": "agendada",
     "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
+    "imagens": 0
+   },
+   {
+    "id": "GP1",
+    "quando": "2026-12-31T16:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Para quem não conseguiu estar na aula 👇\n\nResumo em vídeo: https://youtu.be/yyNTtEvTo_E\n\nQuerem ver onde a vossa clínica perde mais contactos? Marquem uma análise individual, sem custo:\nhttps://calendar.app.google/a6xTNo9DYkuxgeWb9",
     "imagens": 0
    }
   ],
