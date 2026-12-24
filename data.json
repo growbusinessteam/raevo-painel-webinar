@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T16:57+00:00",
+ "gerado_em": "2026-12-24T18:19+00:00",
  "aula": {
   "proxima": "2026-12-31T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -531,6 +531,23 @@
    "lista": "Relatórios",
    "pai": null,
    "atualizado": "2026-11-24T08:58:25.891000+00:00"
+  },
+  {
+   "id": "123jpnbcxnq",
+   "nome": "[Raevo] Registrar aprendizados e definir as próximas ações — Atendimento Organizado",
+   "url": "https://app.clickup.com/t/123jpnbcxnq",
+   "estado": "pendente",
+   "status": "backlog",
+   "cor": "#87909e",
+   "responsaveis": [
+    "Thiago Viana",
+    "Henrique Mocellin Barbosa",
+    "Alysson Oliveira"
+   ],
+   "prazo": "2027-01-19",
+   "lista": "Relatórios",
+   "pai": null,
+   "atualizado": "2026-10-19T22:33:06.426000+01:00"
   },
   {
    "id": "123jpnbffbj",
