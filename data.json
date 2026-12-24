@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T12:56+00:00",
+ "gerado_em": "2026-12-24T13:56+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -606,21 +606,21 @@
    {
     "id": "G8",
     "quando": "2026-12-24T12:40:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
     "imagens": 0
    },
    {
     "id": "G10",
     "quando": "2026-12-24T13:05:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
    {
     "id": "G11",
     "quando": "2026-12-24T13:15:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    },
@@ -699,6 +699,20 @@
     "quando": "2026-12-31T12:40:00+00:00",
     "estado": "agendada",
     "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
+    "imagens": 0
+   },
+   {
+    "id": "G10",
+    "quando": "2026-12-31T13:05:00+00:00",
+    "estado": "agendada",
+    "texto": "🔴 Já estamos ao vivo. Ainda vão a tempo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
+    "imagens": 0
+   },
+   {
+    "id": "G11",
+    "quando": "2026-12-31T13:15:00+00:00",
+    "estado": "agendada",
+    "texto": "Agora a parte prática: as etapas do atendimento, passo a passo 👇\nhttps://meet.google.com/ehy-eymf-bpj",
     "imagens": 0
    }
   ],
