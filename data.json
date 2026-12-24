@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T10:55+00:00",
+ "gerado_em": "2026-12-24T12:56+00:00",
  "aula": {
   "proxima": "2026-12-24T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -599,7 +599,7 @@
    {
     "id": "G7",
     "quando": "2026-12-24T12:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
     "imagens": 0
    },
@@ -686,6 +686,20 @@
     "estado": "agendada",
     "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
     "imagens": 1
+   },
+   {
+    "id": "G7",
+    "quando": "2026-12-31T12:00:00+00:00",
+    "estado": "agendada",
+    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
+    "imagens": 0
+   },
+   {
+    "id": "G8",
+    "quando": "2026-12-31T12:40:00+00:00",
+    "estado": "agendada",
+    "texto": "🟢 *Sala aberta*\nhttps://meet.google.com/ehy-eymf-bpj\n\nComeçamos às 13h 🇵🇹 / 10h 🇧🇷.",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
