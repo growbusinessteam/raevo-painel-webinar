@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T06:37+00:00",
+ "gerado_em": "2026-12-29T12:55+00:00",
  "aula": {
   "proxima": "2026-12-31T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -73,7 +73,7 @@
   },
   {
    "etapa": "Entrou no Grupo",
-   "total": 46
+   "total": 51
   },
   {
    "etapa": "Compareceu Webinar",
@@ -569,13 +569,6 @@
   "pausado": true,
   "mensagens": [
    {
-    "id": "GSa1",
-    "quando": "2026-12-26T11:00:00+00:00",
-    "estado": "não saiu",
-    "texto": "*Teste de 5 minutos* ⏱️\n\nAbram o WhatsApp da clínica e contem quantas pessoas pediram o preço esta semana e ficaram sem resposta depois do \"vou pensar\".\n\nSe não for zero, há pacientes à espera de que alguém volte a falar com eles.",
-    "imagens": 0
-   },
-   {
     "id": "GD1",
     "quando": "2026-12-27T19:00:00+00:00",
     "estado": "não saiu",
@@ -592,7 +585,7 @@
    {
     "id": "GT1",
     "quando": "2026-12-29T12:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
     "imagens": 0
    },
@@ -679,6 +672,13 @@
     "estado": "agendada",
     "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
     "imagens": 1
+   },
+   {
+    "id": "GT1",
+    "quando": "2027-01-05T12:00:00+00:00",
+    "estado": "agendada",
+    "texto": "📄 *Guia de atendimento para a secretária*\n\nMensagens prontas para o primeiro contacto, para quem pede o preço, para quem não responde e para lembrar a consulta.\n\nÉ copiar e adaptar à clínica 👇\nhttps://docs.google.com/document/d/1QHSdSefugwcdkt2pop6JyGeXm-tmMR4TGIvvbB67uyg/edit\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷: aula ao vivo.",
+    "imagens": 0
    }
   ],
   "ultimos_registos": [
