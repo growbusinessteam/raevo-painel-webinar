@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T20:56+00:00",
+ "gerado_em": "2026-12-30T21:57+00:00",
  "aula": {
   "proxima": "2026-12-31T13:00:00+00:00",
   "nota": "Todas as quintas, 13h Lisboa / 10h Brasil"
@@ -65,7 +65,9 @@
    "caminho": "docs/mensagens-grupo-privado.md"
   }
  ],
- "erros": [],
+ "erros": [
+  "timer: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ],
  "funil": [
   {
    "etapa": "Respondeu Formulário",
@@ -73,7 +75,7 @@
   },
   {
    "etapa": "Entrou no Grupo",
-   "total": 109
+   "total": 111
   },
   {
    "etapa": "Compareceu Webinar",
@@ -164,21 +166,6 @@
    "lista": "Planejamento & Cronograma",
    "pai": null,
    "atualizado": "2026-12-14T18:36:04.372000+00:00"
-  },
-  {
-   "id": "123jpnbeett",
-   "nome": "[Raevo] Webinar",
-   "url": "https://app.clickup.com/t/123jpnbeett",
-   "estado": "em curso",
-   "status": "em andamento",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": null,
-   "lista": "Atividades & Rotinas Comerciais",
-   "pai": null,
-   "atualizado": "2026-12-08T08:58:50.136000+00:00"
   },
   {
    "id": "123jpnbf95m",
@@ -362,219 +349,11 @@
    "lista": "Scripts & Playbooks",
    "pai": null,
    "atualizado": "2026-11-23T11:46:46.852000+00:00"
-  },
-  {
-   "id": "123jpnbe833",
-   "nome": "[Raevo] SDR Webinar",
-   "url": "https://app.clickup.com/t/123jpnbe833",
-   "estado": "em curso",
-   "status": "em andamento",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-02",
-   "lista": "Atividades & Rotinas Comerciais",
-   "pai": null,
-   "atualizado": "2026-11-04T16:16:29.617000+00:00"
-  },
-  {
-   "id": "123jpnbcxnj",
-   "nome": "[Raevo] Criar roteiro e apresentação do webinar — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnj",
-   "estado": "em curso",
-   "status": "planejameto",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Thiago Viana",
-    "Alysson Oliveira"
-   ],
-   "prazo": null,
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-10-19T22:32:27.554000+01:00"
-  },
-  {
-   "id": "123jpnbcxn3",
-   "nome": "[Raevo] Selecionar e organizar estudos de caso — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxn3",
-   "estado": "feito",
-   "status": "concluído",
-   "cor": "#008844",
-   "responsaveis": [
-    "Thiago Viana",
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-10-16",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-23T09:34:45.769000+00:00"
-  },
-  {
-   "id": "123jpnbd91n",
-   "nome": "RAEVO | [Raevo] [Leads] [20.10.26] Webinar  ",
-   "url": "https://app.clickup.com/t/123jpnbd91n",
-   "estado": "em curso",
-   "status": "em veiculação",
-   "cor": "#38b000",
-   "responsaveis": [
-    "Henrique Mocellin Barbosa"
-   ],
-   "prazo": "2026-12-22",
-   "lista": "Gestão de Campanhas",
-   "pai": null,
-   "atualizado": "2026-12-15T19:17:19.406000+00:00"
-  },
-  {
-   "id": "123jpnbf105",
-   "nome": "[Raevo] Anuncios Webinar",
-   "url": "https://app.clickup.com/t/123jpnbf105",
-   "estado": "em curso",
-   "status": "designer & edição",
-   "cor": "#d33d44",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-11-12",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-20T01:58:30.868000+00:00"
-  },
-  {
-   "id": "123jpnbcxnh",
-   "nome": "[Raevo] Produzir anúncios e conteúdos orgânicos — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnh",
-   "estado": "em curso",
-   "status": "planejameto",
-   "cor": "#1090e0",
-   "responsaveis": [
-    "Thiago Viana",
-    "Alysson Oliveira",
-    "Pedro Raphael"
-   ],
-   "prazo": "2026-11-24",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-23T08:36:39.817000+00:00"
-  },
-  {
-   "id": "123jpnbevq5",
-   "nome": "[Raevo] Anúncio webinar — problema específico e gargalo (2 versões) | Reels",
-   "url": "https://app.clickup.com/t/123jpnbevq5",
-   "estado": "feito",
-   "status": "em teste",
-   "cor": "#6647f0",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": null,
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-12-22T17:28:07.344000+00:00"
-  },
-  {
-   "id": "123jpnbf2kw",
-   "nome": "[Raevo] Anúncio webinar — antes e depois (tela + fala) | Vídeo",
-   "url": "https://app.clickup.com/t/123jpnbf2kw",
-   "estado": "pendente",
-   "status": "ideias",
-   "cor": "#8d8d8d",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-12-03",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-23T09:04:24.683000+00:00"
-  },
-  {
-   "id": "123jpnbf5n4",
-   "nome": "[Raevo] Editar vídeo do webinar sobre crescer sem perder o controlo do atendimento",
-   "url": "https://app.clickup.com/t/123jpnbf5n4",
-   "estado": "em curso",
-   "status": "designer & edição",
-   "cor": "#d33d44",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-11-16",
-   "lista": "Produção de Conteúdo",
-   "pai": null,
-   "atualizado": "2026-11-18T17:22:47.412000+00:00"
-  },
-  {
-   "id": "123jpnbcxne",
-   "nome": "[Raevo] Criar dashboard de acompanhamento dos resultados — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxne",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#8a817c",
-   "responsaveis": [
-    "Thiago Viana"
-   ],
-   "prazo": "2026-12-04",
-   "lista": "Trackeamento & Dashboards",
-   "pai": null,
-   "atualizado": "2026-11-23T09:04:27.094000+00:00"
-  },
-  {
-   "id": "123jpnbcxnp",
-   "nome": "[Raevo] Consolidar os resultados semanais da campanha — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnp",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Alysson Oliveira"
-   ],
-   "prazo": "2026-11-24",
-   "lista": "Relatórios",
-   "pai": null,
-   "atualizado": "2026-11-24T08:58:25.891000+00:00"
-  },
-  {
-   "id": "123jpnbcxnq",
-   "nome": "[Raevo] Registrar aprendizados e definir as próximas ações — Atendimento Organizado",
-   "url": "https://app.clickup.com/t/123jpnbcxnq",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Thiago Viana",
-    "Henrique Mocellin Barbosa",
-    "Alysson Oliveira"
-   ],
-   "prazo": "2027-01-19",
-   "lista": "Relatórios",
-   "pai": null,
-   "atualizado": "2026-10-19T22:33:06.426000+01:00"
-  },
-  {
-   "id": "123jpnbffbj",
-   "nome": "[Raevo] Subir e otimizar os anúncios R1 e R2 do webinar (teste de ganchos) + medir o funil",
-   "url": "https://app.clickup.com/t/123jpnbffbj",
-   "estado": "pendente",
-   "status": "backlog",
-   "cor": "#87909e",
-   "responsaveis": [
-    "Henrique Mocellin Barbosa"
-   ],
-   "prazo": "2026-11-27",
-   "lista": "Planejamento & Cronograma",
-   "pai": null,
-   "atualizado": "2026-11-23T16:26:49.287000+00:00"
   }
  ],
  "aquecimento": {
   "pausado": true,
   "mensagens": [
-   {
-    "id": "G1",
-    "quando": "2026-12-28T10:00:00+00:00",
-    "estado": "não saiu",
-    "texto": "👆 Numa clínica que acompanhamos, 49 dos 64 contactos encerrados tornaram-se consulta.\n\nA diferença: cada contacto passou a ter um próximo passo.\n\nQuinta, 13h 🇵🇹 / 10h 🇧🇷, mostro como, ao vivo.",
-    "imagens": 1
-   },
    {
     "id": "GT1",
     "quando": "2026-12-29T12:00:00+00:00",
@@ -592,14 +371,14 @@
    {
     "id": "G4",
     "quando": "2026-12-30T21:00:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
     "imagens": 0
    },
    {
     "id": "G5",
     "quando": "2026-12-31T09:30:00+00:00",
-    "estado": "agendada",
+    "estado": "não saiu",
     "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
     "imagens": 1
    },
@@ -678,6 +457,27 @@
     "quando": "2027-01-06T09:00:00+00:00",
     "estado": "agendada",
     "texto": "*Façam isto hoje* ⏱️\n\nProcurem no WhatsApp da clínica quem pediu o preço esta semana e não marcou.\n\nEnviem só:\n\"Olá, [nome]! Ficou com alguma dúvida?\"\n\nAmanhã, 13h 🇵🇹 / 10h 🇧🇷, mostro o resto ao vivo.",
+    "imagens": 0
+   },
+   {
+    "id": "G4",
+    "quando": "2027-01-06T21:00:00+00:00",
+    "estado": "agendada",
+    "texto": "Amanhã, 13h 🇵🇹 / 10h 🇧🇷, aula ao vivo 🟢\n\nComo levar mais contactos até à consulta, com a procura que já têm.\n\nSe puderem, tragam quem atende o WhatsApp da clínica. O link sai aqui no grupo.",
+    "imagens": 0
+   },
+   {
+    "id": "G5",
+    "quando": "2027-01-07T09:30:00+00:00",
+    "estado": "agendada",
+    "texto": "👆 Antes, esta clínica não sabia quantos contactos marcavam.\n\nHoje vê tudo: 49 dos 64 contactos encerrados tornaram-se consulta.\n\nÀs 13h 🇵🇹 / 10h 🇧🇷 mostro como lá chegaram.",
+    "imagens": 1
+   },
+   {
+    "id": "G7",
+    "quando": "2027-01-07T12:00:00+00:00",
+    "estado": "agendada",
+    "texto": "⏰ *Falta 1 hora*\n\nÀs 13h 🇵🇹 / 10h 🇧🇷: onde a clínica perde pacientes depois da primeira mensagem, e como resolver.\n\nO link sai aqui às 12h40.",
     "imagens": 0
    }
   ],
